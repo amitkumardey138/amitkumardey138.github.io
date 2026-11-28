@@ -3,73 +3,260 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Amit Kumar Dey | EEE, CUET</title>
-<meta name="description" content="Final-year EEE student at CUET. Machine learning, signal and image processing, Python, C++, MATLAB.">
-<style>
-:root{--bg:#0f1420;--card:#171e2e;--tx:#e8ecf4;--mu:#9aa6bd;--ac:#5b8cff}
-*{box-sizing:border-box}
-body{margin:0;font:16px/1.6 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx)}
-a{color:var(--ac);text-decoration:none}a:hover{text-decoration:underline}
-.w{max-width:900px;margin:0 auto;padding:0 20px}
-header{padding:70px 0 30px}
-h1{font-size:2.4rem;margin:0 0 6px}
-.sub{color:var(--mu);font-size:1.1rem;margin:0 0 18px}
-.btn{display:inline-block;padding:8px 16px;border:1px solid var(--ac);border-radius:8px;margin:0 8px 8px 0}
-h2{margin:46px 0 16px;font-size:1.4rem;border-bottom:1px solid #2a3350;padding-bottom:8px}
-.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
-.c{background:var(--card);border-radius:12px;padding:18px}
-.c h3{margin:0 0 6px;font-size:1.05rem}
-.c p{margin:0;color:var(--mu);font-size:.95rem}
-.t{display:inline-block;font-size:.75rem;color:var(--ac);margin-top:10px;margin-right:6px}
-ul{padding-left:20px;color:var(--mu)}li{margin-bottom:6px}li b{color:var(--tx)}
-footer{padding:40px 0;color:var(--mu);font-size:.9rem}
-.ph{width:140px;height:140px;border-radius:50%;object-fit:cover;float:right;margin:0 0 12px 20px;border:2px solid #2a3350}
-</style>
+<title>Amit Kumar Dey | EEE, CUET | ML, Signal and Image Processing</title>
+<meta name="description" content="Final-year EEE student at CUET building tools in Python and MATLAB. Interested in machine learning, signal processing and image processing.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="w">
-<header>
-<img class="ph" src="data:image/jpeg;base64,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" alt="Amit Kumar Dey">
-<h1>Amit Kumar Dey</h1>
-<p class="sub">Final-year EEE student at CUET, Chattogram, Bangladesh<br>Machine learning · Signal and image processing · Python · C++ · MATLAB</p>
-<a class="btn" href="https://www.linkedin.com/in/amitkumardey138" target="_blank" rel="noopener">LinkedIn</a>
-<a class="btn" href="https://github.com/amitkumardey138" target="_blank" rel="noopener">GitHub</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home">Amit Kumar Dey</a>
+    <nav id="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" data-tab="home">Home</button>
+      <button role="tab" data-tab="about">About</button>
+      <button role="tab" data-tab="projects">Projects</button>
+      <button role="tab" data-tab="experience">Experience</button>
+      <button role="tab" data-tab="skills">Skills</button>
+      <button role="tab" data-tab="contact">Contact</button>
+    </nav>
+  </div>
 </header>
 
-<h2>About</h2>
-<p>I study Electrical and Electronics Engineering at Chittagong University of Engineering and Technology (CUET). I enjoy coding and logical problem solving, and I am building my path toward machine learning, signal processing and image processing. My BSc thesis is on a physics-informed graph neural network for transient stability assessment.</p>
+<main class="wrap">
 
-<h2>Projects</h2>
-<div class="g">
-<div class="c"><h3>Physics-Informed GNN Thesis</h3><p>BSc thesis on transient stability assessment with a physics-informed graph neural network. Work in progress.</p><span class="t">Machine learning</span><span class="t">Thesis</span></div>
-<div class="c"><h3>Wi-Fi + Telegram Print Server</h3><p>Turns an old laptop into a print server for a shared USB printer: web page, Telegram bot and a cost-sharing log.</p><span class="t">Python</span><span class="t">Flask</span><br><a href="https://github.com/amitkumardey138/wifi-telegram-print-server" target="_blank" rel="noopener">View on GitHub</a></div>
-<div class="c"><h3>CT-MRI Image Fusion</h3><p>Group project on blending CT and MRI images with image processing.</p><span class="t">Python</span><span class="t">Image processing</span></div>
-<div class="c"><h3>Transformer Design</h3><p>Transformer design calculations written in C++ as an extra task in Electrical Machine Design (EEE 240).</p><span class="t">C++</span><br><a href="https://github.com/amitkumardey138/Transformer_design" target="_blank" rel="noopener">View on GitHub</a></div>
-<div class="c"><h3>Distance Measurement</h3><p>Arduino-based distance meter from Measurement and Instrumentation Sessional (EEE 354).</p><span class="t">C++</span><span class="t">Arduino</span><br><a href="https://github.com/amitkumardey138/Distance_measurement" target="_blank" rel="noopener">View on GitHub</a></div>
-<div class="c"><h3>PCM Decoder</h3><p>Pulse code modulation decoder for Electronic Communication Sessional (EEE 368), simulated in Simulink and Proteus and tested with Arduino.</p><span class="t">Communication</span><span class="t">Simulink</span></div>
-<div class="c"><h3>Digital Modulation and FSK</h3><p>Telecommunication sessional work on digital modulation schemes including FSK.</p><span class="t">MATLAB</span></div>
-<div class="c"><h3>Lightning Detector</h3><p>Circuit simulation and shop practice project (EEE 222).</p><span class="t">Electronics</span></div>
-<div class="c"><h3>Football Robot</h3><p>Robot built for the Expeditious 2023 competition, where I worked on the design.</p><span class="t">Robotics</span></div>
-</div>
+<!-- HOME -->
+<section id="home" class="pane">
+  <div class="hero">
+    <img class="ph" src="photo.jpg" alt="Amit Kumar Dey">
+    <div>
+      <p class="eyebrow">EEE · CUET · Chattogram, Bangladesh</p>
+      <h1>Hi, I'm Amit.<br><span class="grad">I build things with code and signals.</span></h1>
+      <p class="lead">Final-year Electrical and Electronic Engineering student. I work in Python, C++ and MATLAB on machine learning, signal processing and image processing, and I like turning real problems around me into working tools.</p>
+      <div class="row">
+        <button class="btn" data-go="projects">See my projects</button>
+        <a class="btn o" href="Amit_Kumar_Dey_CV.pdf">Download CV</a>
+        <button class="btn o" data-go="contact">Contact me</button>
+      </div>
+    </div>
+  </div>
 
-<h2>Experience and Activities</h2>
-<ul>
-<li><b>Organizing Secretary</b>, IEEE CUET Signal Processing Society (Aug 2026 to present)</li>
-<li><b>Publicity Coordinator</b>, IEEE CUET Student Branch (from Sep 2025)</li>
-<li><b>Internship</b>, DESCO, Dhaka (2026)</li>
-<li><b>Private tutor</b>, physics, math, chemistry and ICT (since 2023)</li>
-</ul>
+  <div class="facts">
+    <div><b>BSc EEE</b><span>CUET, expected 2027</span></div>
+    <div><b>Thesis</b><span>Physics-informed graph neural networks</span></div>
+    <div><b>IEEE CUET SPS</b><span>Organizing Secretary</span></div>
+    <div><b>Looking for</b><span>Entry-level software / ML / signal and image processing roles</span></div>
+  </div>
 
-<h2>Education</h2>
-<ul><li><b>B.Sc. in Electrical and Electronics Engineering</b>, CUET (Jan 2023 to 2027)</li></ul>
+  <h2>Featured project</h2>
+  <article class="card feat" data-open="print-server" tabindex="0" role="button">
+    <div>
+      <h3>Wi-Fi and Telegram Print Server</h3>
+      <p class="mu">Python · Flask · Telegram Bot API · Google Apps Script</p>
+      <p>An old laptop and a USB printer, turned into a shared print server. Anyone in our room prints from a phone over Wi-Fi or Telegram, even two-sided on a one-sided printer, and the ink cost is split fairly by what each person prints.</p>
+      <span class="more">Read the full story →</span>
+    </div>
+    <img src="print-demo.jpg" alt="Print server web page (demo data)">
+  </article>
+</section>
 
-<h2>Skills</h2>
-<p style="color:var(--mu)">Python (NumPy) · C++ · MATLAB / Simulink · Arduino · Proteus · Flask · Git and GitHub · Signal and image processing basics</p>
+<!-- ABOUT -->
+<section id="about" class="pane">
+  <h2>About me</h2>
+  <p>I am in the final year of my BSc in EEE at Chittagong University of Engineering and Technology (CUET). What I enjoy most is coding and logical problem solving: machine learning, signal processing and image processing.</p>
+  <p>My BSc thesis uses physics-informed graph neural networks. Outside class I build tools that solve problems around me, like the print server my roommates and I use every day, and I help run the IEEE CUET Signal Processing Society as its Organizing Secretary. I also tutor physics and math, which keeps me good at explaining things simply.</p>
 
-<h2>Contact</h2>
-<p style="color:var(--mu)">Email: <a href="mailto:amitkumardey138@gmail.com">amitkumardey138@gmail.com</a> · <a href="https://www.linkedin.com/in/amitkumardey138">LinkedIn</a> · <a href="https://github.com/amitkumardey138">GitHub</a></p>
+  <h3 class="sec">Education</h3>
+  <div class="tl">
+    <div><b>BSc in Electrical and Electronic Engineering</b><span class="mu">CUET, Chattogram · 2023 – expected 2027 · CGPA 3.15 / 4.00</span><span class="mu">Technical Scholarship, awarded three times</span></div>
+    <div><b>HSC (Science)</b><span class="mu">Sabujbagh Government College, Dhaka · 2021 · GPA 5.00 / 5.00</span></div>
+    <div><b>SSC (Science)</b><span class="mu">Motijheel Model School &amp; College, Dhaka · 2019 · GPA 4.89 / 5.00</span></div>
+  </div>
 
-<footer>© 2026 Amit Kumar Dey</footer>
-</div>
+  <h3 class="sec">What I am looking for</h3>
+  <p>An entry-level, full-time role (or internship) in software, machine learning, or signal and image processing, where I can keep learning fast and build things that get used.</p>
+
+  <h3 class="sec">Beyond engineering</h3>
+  <p>Table tennis, running (I ran the CUET 9 km mini-marathon), and games.</p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="pane">
+  <div id="plist">
+    <h2>Projects</h2>
+    <p class="mu">Click a project to see the problem, what I built, and the tools.</p>
+    <div class="grid" id="pgrid"></div>
+  </div>
+  <div id="pdetail" hidden></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="pane">
+  <h2>Experience and leadership</h2>
+  <div class="tl">
+    <div><b>Organizing Secretary</b><span class="mu">IEEE CUET Signal Processing Society · Aug 2026 – present</span>
+      <p>Organizing events and activities for students interested in signal processing.</p></div>
+    <div><b>Publicity Coordinator</b><span class="mu">IEEE CUET Student Branch · Sep 2025 – 2026</span>
+      <p>Promoted the branch's events and programs to students.</p></div>
+    <div><b>Intern</b><span class="mu">Dhaka Electricity Supply PLC (DESCO) · Apr 26 – May 7, 2026</span>
+      <p>Two-week internship on how electricity distribution works in practice, including substation equipment and protection systems. <a href="desco.html">See certificate</a></p></div>
+    <div><b>Private tutor</b><span class="mu">Physics and math · 2023 – present</span>
+      <p>Teaching school and college students, which also helps fund my studies.</p></div>
+    <div><b>Organizing Committee member</b><span class="mu">SCIBLITZ 1.0</span></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="pane">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>Programming</h3><span class="tag">Python</span><span class="tag">C++</span><span class="tag">MATLAB</span></div>
+    <div class="card"><h3>ML, signals and images</h3><span class="tag">Machine learning</span><span class="tag">Graph neural networks</span><span class="tag">Image processing</span><span class="tag">Image fusion</span><span class="tag">Computer vision</span></div>
+    <div class="card"><h3>Web and automation</h3><span class="tag">Flask</span><span class="tag">Telegram Bot API</span><span class="tag">Google Apps Script</span><span class="tag">SQLite</span></div>
+    <div class="card"><h3>Engineering tools</h3><span class="tag">Simulink</span><span class="tag">Arduino</span><span class="tag">PCB design</span><span class="tag">Proteus</span><span class="tag">PSpice</span></div>
+    <div class="card"><h3>Everyday tools</h3><span class="tag">Git / GitHub</span><span class="tag">MS Office</span><span class="tag">LaTeX</span></div>
+    <div class="card"><h3>Languages</h3><span class="tag">Bengali</span><span class="tag">English</span><span class="tag">Hindi</span></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="pane">
+  <h2>Contact</h2>
+  <p>I am open to entry-level roles, internships and research collaboration. The fastest way to reach me is email.</p>
+  <div class="row">
+    <a class="btn" href="mailto:amitkumardey138@gmail.com">amitkumardey138@gmail.com</a>
+    <a class="btn o" href="https://www.linkedin.com/in/amitkumardey138">LinkedIn</a>
+    <a class="btn o" href="https://github.com/amitkumardey138">GitHub</a>
+    <a class="btn o" href="Amit_Kumar_Dey_CV.pdf">Download CV</a>
+  </div>
+</section>
+
+<footer>© 2026 Amit Kumar Dey · Chattogram, Bangladesh</footer>
+</main>
+
+<script>
+/* ---------- project data (only facts I have verified) ---------- */
+var P = [
+ {id:"print-server", title:"Wi-Fi and Telegram Print Server", sub:"Python · Flask · Telegram Bot API · Google Apps Script",
+  blurb:"A shared printer made smart: print from any phone over Wi-Fi or Telegram, two-sided on a one-sided printer, with fair cost sharing.",
+  tags:["Python","Flask","Telegram","Google Sheets"],
+  code:"https://github.com/amitkumardey138/wifi-telegram-print-server", full:true},
+ {id:"thesis", title:"Physics-Informed GNN (BSc thesis)", sub:"Graph neural networks · Python · ANDES",
+  blurb:"Real-time transient stability assessment of renewable-dominated power systems using physics-informed graph neural networks.",
+  tags:["Python","GNN","Power systems","Research"],
+  problem:"Power grids with more renewable energy are harder to keep stable after a fault. Operators need a fast way to tell whether the system will stay stable or not.",
+  did:["Frame the task as stable / unstable classification on the IEEE 9-bus and 39-bus test systems.","Generate fault simulations with the ANDES power-system tool.","Compare models, including graph neural networks that use physical knowledge of the grid.","Test how results change as renewable penetration varies (0%, 25%, 50%, 75%)."],
+  tools:["Python","ANDES","Google Colab","Graph neural networks"],
+  status:"In progress. Results and code are kept private until the paper goes through conference review (ECCE 2027 target)."},
+ {id:"fusion", title:"CT-MRI Image Fusion", sub:"Image processing · Group project",
+  blurb:"Merges a brain CT and an MRI image into one image that keeps bone detail and soft-tissue detail together.",
+  tags:["Image processing","Medical imaging"],
+  problem:"CT shows bone well and MRI shows soft tissue well. Doctors would like both in one image.",
+  did:["Built a fusion pipeline that combines a CT and an MRI slice into a single image.","Worked on it as a group project, with an idea suggested by our advisor."],
+  tools:["Image processing"],
+  status:"Finished as a group project, then paused. Paired CT and MRI scans of the same patient are confidential and hard to get openly, so I did not take it further. It is where my interest in image processing started."},
+ {id:"transformer", title:"Transformer Design", sub:"Engineering design · Code on GitHub",
+  blurb:"A transformer design project with the calculation code on GitHub.",
+  tags:["Engineering design","Code"],
+  did:["Worked through the design of a transformer and kept the code in a public repository."],
+  tools:["See the repository"], code:"https://github.com/amitkumardey138/Transformer_design"},
+ {id:"distance", title:"Distance Measurement", sub:"Measurement · Code on GitHub",
+  blurb:"A distance measurement project with its code on GitHub.",
+  tags:["Measurement","Code"],
+  did:["Built a distance measurement setup and published the code."],
+  tools:["See the repository"], code:"https://github.com/amitkumardey138/Distance_measurement"},
+ {id:"comm", title:"PCM and Digital Modulation (FSK)", sub:"Communication systems · Coursework",
+  blurb:"Coursework projects on encoding, decoding and digital modulation.",
+  tags:["Communication","Coursework"],
+  did:["Worked on PCM encoding and decoding, and on digital modulation including FSK."],
+  tools:["Coursework"]},
+ {id:"hardware", title:"Lightning Detector · Football Robot", sub:"Hardware",
+  blurb:"Hardware projects from coursework and team activities.",
+  tags:["Hardware","Teamwork"],
+  did:["Built a lightning detector as a hardware project.","Worked on the design of a football robot as part of a team."],
+  tools:["Hardware / electronics"]}
+];
+
+/* ---------- print server full story ---------- */
+var PS = '\
+<h3 class="sec">The problem</h3>\
+<p>In our shared room we had one cheap one-sided USB printer. Printing meant plugging in a cable, waiting your turn, flipping pages by hand, and arguing about who owes how much ink. I wanted anyone to print from their phone, and the cost to be fair and recorded.</p>\
+<h3 class="sec">What I built</h3>\
+<p>An old Windows laptop now runs a server connected to the printer. People print from a web page on the room\'s Wi-Fi, or send files to a Telegram bot from anywhere (for example, forward a PDF from WhatsApp). The server prepares the pages, prints them, shows live progress, and logs who printed what.</p>\
+<h3 class="sec">What makes it different</h3>\
+<div class="grid">\
+<div class="card"><h4>Two-sided on a one-sided printer</h4><p>Prints all front sides, tells you how many sheets to flip, then prints the backs. It learns how the printer flips from a short 2-sheet test.</p></div>\
+<div class="card"><h4>Booklet mode</h4><p>Reorders pages for fold-and-staple booklets.</p></div>\
+<div class="card"><h4>Smart colour</h4><p>Colour pages print in colour, black-and-white pages use black ink only, which saves expensive ink.</p></div>\
+<div class="card"><h4>Who pays?</h4><p>Split the cost equally, per copy, or by custom amounts. Every print is logged to a Google Sheet, even if the internet is down (it retries later).</p></div>\
+<div class="card"><h4>Real live progress</h4><p>Reads the Windows print queue every second and shows the real "page 3 of 8", with Cancel and Retry buttons.</p></div>\
+<div class="card"><h4>Many file types</h4><p>PDF, photos, Word, PowerPoint and Excel. Copies, page ranges, odd/even pages, pages per sheet, fit to A4.</p></div>\
+<div class="card"><h4>Fair queue</h4><p>One job at a time. While you flip pages the printer is reserved for you.</p></div>\
+<div class="card"><h4>Safe access</h4><p>New Telegram users need approval from the admin with one tap. Time-limited access expires automatically.</p></div>\
+<div class="card"><h4>Runs by itself</h4><p>Starts with Windows, restarts after a crash or power cut, and makes a short user guide with a Wi-Fi QR code.</p></div>\
+</div>\
+<h3 class="sec">How it works</h3>\
+<div class="step"><span>1</span><div>A file arrives from the web page or the Telegram bot and is converted to PDF.</div></div>\
+<div class="step"><span>2</span><div>A layout engine (Python and pypdf) builds the exact pages for the paper: page range, pages per sheet or booklet order, fitted to A4. Two-sided jobs are split into a front pass and a back pass.</div></div>\
+<div class="step"><span>3</span><div>SumatraPDF prints the PDF silently at 100%, so the printer driver never rescales it.</div></div>\
+<div class="step"><span>4</span><div>A single queue prints one job at a time and waits for Windows to finish before starting the next.</div></div>\
+<div class="step"><span>5</span><div>After a real success, one row is saved locally and then sent to the Google Sheet in the background.</div></div>\
+<img class="sh" src="print-architecture.jpg" alt="Architecture diagram of the print server"><div class="cap">Simplified architecture (illustration).</div>\
+<h3 class="sec">The web page</h3>\
+<img class="sh" style="max-width:380px" src="print-demo.jpg" alt="Print server web page with demo data"><div class="cap">The real web page, shown with demo data (no real names or files).</div>\
+<h3 class="sec">Tools used</h3>\
+<span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Waitress</span><span class="tag">pypdf</span><span class="tag">Pillow</span><span class="tag">pywin32</span><span class="tag">SumatraPDF</span><span class="tag">LibreOffice</span><span class="tag">Telegram Bot API</span><span class="tag">Google Apps Script</span><span class="tag">SQLite</span>';
+
+/* ---------- rendering ---------- */
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function tagsHtml(a){return a.map(function(t){return '<span class="tag">'+t+'</span>'}).join('')}
+
+var grid=$('#pgrid');
+grid.innerHTML=P.map(function(p,i){
+  return '<article class="card pc'+(i===0?' f':'')+'" data-open="'+p.id+'" tabindex="0" role="button">'+
+   '<h3>'+p.title+'</h3><p class="mu sm">'+p.sub+'</p><p>'+p.blurb+'</p>'+tagsHtml(p.tags)+
+   '<span class="more">View details →</span></article>';
+}).join('');
+
+function showDetail(id){
+  var p=P.filter(function(x){return x.id===id})[0]; if(!p) return;
+  var h='<button class="back" data-back>← All projects</button><h2 class="ptitle">'+p.title+'</h2><p class="mu">'+p.sub+'</p>';
+  if(p.full){ h+=PS; }
+  else{
+    if(p.problem) h+='<h3 class="sec">The problem</h3><p>'+p.problem+'</p>';
+    if(p.did) h+='<h3 class="sec">What I did</h3><ul>'+p.did.map(function(d){return '<li>'+d+'</li>'}).join('')+'</ul>';
+    if(p.tools) h+='<h3 class="sec">Tools</h3>'+tagsHtml(p.tools);
+    if(p.status) h+='<h3 class="sec">Status</h3><p>'+p.status+'</p>';
+  }
+  if(p.code) h+='<p class="row"><a class="btn" href="'+p.code+'">View code on GitHub</a></p>';
+  $('#pdetail').innerHTML=h; $('#pdetail').hidden=false; $('#plist').hidden=true;
+  window.scrollTo(0,0);
+}
+function showList(){ $('#pdetail').hidden=true; $('#plist').hidden=false; }
+
+/* ---------- tabs via hash: #home, #projects, #projects/print-server ---------- */
+var TABS=['home','about','projects','experience','skills','contact'];
+function route(){
+  var parts=(location.hash||'#home').slice(1).split('/');
+  var t=TABS.indexOf(parts[0])>-1?parts[0]:'home';
+  $$('.pane').forEach(function(s){s.classList.toggle('on',s.id===t)});
+  $$('#tabs button').forEach(function(b){var a=b.dataset.tab===t;b.classList.toggle('active',a);b.setAttribute('aria-selected',a)});
+  if(t==='projects'){ parts[1]?showDetail(parts[1]):showList(); }
+  window.scrollTo(0,0);
+}
+function go(h){ location.hash=h; }
+document.addEventListener('click',function(e){
+  var el=e.target.closest('[data-tab],[data-go],[data-open],[data-back]'); if(!el) return;
+  if(el.dataset.tab) go(el.dataset.tab);
+  else if(el.dataset.go) go(el.dataset.go);
+  else if(el.dataset.open) go('projects/'+el.dataset.open);
+  else if(el.hasAttribute('data-back')) go('projects');
+});
+document.addEventListener('keydown',function(e){
+  if((e.key==='Enter'||e.key===' ')&&e.target.dataset&&e.target.dataset.open){e.preventDefault();go('projects/'+e.target.dataset.open)}
+});
+window.addEventListener('hashchange',route); route();
+</script>
 </body>
 </html>
