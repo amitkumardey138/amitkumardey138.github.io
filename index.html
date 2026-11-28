@@ -127,6 +127,7 @@
     <a class="btn" href="mailto:amitkumardey138@gmail.com">amitkumardey138@gmail.com</a>
     <a class="btn o" href="https://www.linkedin.com/in/amitkumardey138">LinkedIn</a>
     <a class="btn o" href="https://github.com/amitkumardey138">GitHub</a>
+    <a class="btn o" href="https://www.facebook.com/amitkumardey138">Facebook</a>
     <a class="btn o" href="Amit_Kumar_Dey_CV.pdf">Download CV</a>
   </div>
 </section>
@@ -137,44 +138,68 @@
 <script>
 /* ---------- project data (only facts I have verified) ---------- */
 var P = [
- {id:"print-server", title:"Wi-Fi and Telegram Print Server", sub:"Python · Flask · Telegram Bot API · Google Apps Script",
+ {id:"print-server", title:"Wi-Fi and Telegram Print Server", sub:"Python · Flask · Telegram Bot API · Google Apps Script", when:"Nov 2026 – present",
   blurb:"A shared printer made smart: print from any phone over Wi-Fi or Telegram, two-sided on a one-sided printer, with fair cost sharing.",
   tags:["Python","Flask","Telegram","Google Sheets"],
-  code:"https://github.com/amitkumardey138/wifi-telegram-print-server", full:true},
- {id:"thesis", title:"Physics-Informed GNN (BSc thesis)", sub:"Graph neural networks · Python · ANDES",
-  blurb:"Real-time transient stability assessment of renewable-dominated power systems using physics-informed graph neural networks.",
+  thumb:"print-demo.jpg", code:"https://github.com/amitkumardey138/wifi-telegram-print-server", full:true},
+ {id:"thesis", title:"Physics-Informed GNN (BSc thesis)", sub:"Graph neural networks · Python · ANDES", when:"2026 – present",
+  blurb:"Predicting whether a power grid stays stable after a fault, using a graph neural network that also respects the physics of the system.",
   tags:["Python","GNN","Power systems","Research"],
   problem:"Power grids with more renewable energy are harder to keep stable after a fault. Operators need a fast way to tell whether the system will stay stable or not.",
-  did:["Frame the task as stable / unstable classification on the IEEE 9-bus and 39-bus test systems.","Generate fault simulations with the ANDES power-system tool.","Compare models, including graph neural networks that use physical knowledge of the grid.","Test how results change as renewable penetration varies (0%, 25%, 50%, 75%)."],
+  did:["Frame the task as stable / unstable classification on the IEEE 9-bus and 39-bus test systems.","Generate fault simulations with the ANDES power-system tool.","Compare a physics-informed graph neural network with other machine-learning models.","Test how results change at different renewable-energy levels (0%, 25%, 50%, 75%)."],
   tools:["Python","ANDES","Google Colab","Graph neural networks"],
-  status:"In progress. Results and code are kept private until the paper goes through conference review (ECCE 2027 target)."},
- {id:"fusion", title:"CT-MRI Image Fusion", sub:"Image processing · Group project",
-  blurb:"Merges a brain CT and an MRI image into one image that keeps bone detail and soft-tissue detail together.",
-  tags:["Image processing","Medical imaging"],
-  problem:"CT shows bone well and MRI shows soft tissue well. Doctors would like both in one image.",
-  did:["Built a fusion pipeline that combines a CT and an MRI slice into a single image.","Worked on it as a group project, with an idea suggested by our advisor."],
-  tools:["Image processing"],
-  status:"Finished as a group project, then paused. Paired CT and MRI scans of the same patient are confidential and hard to get openly, so I did not take it further. It is where my interest in image processing started."},
- {id:"transformer", title:"Transformer Design", sub:"Engineering design · Code on GitHub",
-  blurb:"A transformer design project with the calculation code on GitHub.",
-  tags:["Engineering design","Code"],
-  did:["Worked through the design of a transformer and kept the code in a public repository."],
-  tools:["See the repository"], code:"https://github.com/amitkumardey138/Transformer_design"},
- {id:"distance", title:"Distance Measurement", sub:"Measurement · Code on GitHub",
-  blurb:"A distance measurement project with its code on GitHub.",
-  tags:["Measurement","Code"],
-  did:["Built a distance measurement setup and published the code."],
-  tools:["See the repository"], code:"https://github.com/amitkumardey138/Distance_measurement"},
- {id:"comm", title:"PCM and Digital Modulation (FSK)", sub:"Communication systems · Coursework",
-  blurb:"Coursework projects on encoding, decoding and digital modulation.",
-  tags:["Communication","Coursework"],
-  did:["Worked on PCM encoding and decoding, and on digital modulation including FSK."],
-  tools:["Coursework"]},
- {id:"hardware", title:"Lightning Detector · Football Robot", sub:"Hardware",
-  blurb:"Hardware projects from coursework and team activities.",
-  tags:["Hardware","Teamwork"],
-  did:["Built a lightning detector as a hardware project.","Worked on the design of a football robot as part of a team."],
-  tools:["Hardware / electronics"]}
+  status:"In progress. A conference paper from this work is in preparation, so results and code stay private until it is reviewed."},
+ {id:"pcm", title:"PCM Decoder: Design, Simulation and Hardware", sub:"MATLAB · Simulink · Proteus · Arduino · EEE 368", when:"Nov 2025 – Jan 2026",
+  blurb:"A Pulse Code Modulation system that turns an analog signal into bits and rebuilds it, checked in software and on real hardware.",
+  tags:["MATLAB","Simulink","Proteus","Arduino"],
+  problem:"Digital communication starts by turning a smooth analog signal into numbers and then getting the signal back at the other end. The goal was to prove this works from theory, to simulation, to a real circuit.",
+  did:["Sampled a 50 Hz sine wave at 3 kHz with an 8-bit quantizer, which gives 24 kbit/s.","Decoded the bits with bit-to-integer conversion, uniform decoding and a Butterworth low-pass reconstruction filter.","Modelled the whole system in MATLAB/Simulink and in Proteus.","Built it on an Arduino and checked the output on an oscilloscope."],
+  result:"The rebuilt signal closely followed the input, in simulation and on the oscilloscope.",
+  team:"Team of 4 with Md. Monower Hossen Rasel, Saiful Islam Sakib and Md. Zuhayr Akhtab. My part: the presentation slides.",
+  tools:["MATLAB","Simulink","Proteus","Arduino"],
+  gallery:[["img/pcm-decoder-blocks.jpg","Inside the PCM decoder: bit-to-integer converter, uniform decoder and low-pass filter."],["img/pcm-simulink.jpg","Simulink result: original sine (top), PCM bit stream (middle), rebuilt signal (bottom)."],["img/pcm-proteus-circuit.jpg","Proteus circuit: Arduino Uno makes a PWM signal that goes through a low-pass filter."],["img/pcm-proteus-scope.jpg","Proteus oscilloscope: original sine, digital bits and the rebuilt signal."],["img/pcm-hardware.jpg","The hardware version on a breadboard with an Arduino."]]},
+ {id:"fsk", title:"Digital Modulation and FSK Demodulator", sub:"MATLAB · Simulink · Proteus · EEE 474", when:"Jun 2026 – Aug 2026",
+  blurb:"ASK, FSK and PSK in MATLAB, QPSK and QAM in Simulink with noise, and an FSK demodulator designed in Proteus that recovers a text message.",
+  tags:["MATLAB","Simulink","Proteus","Telecommunication"],
+  problem:"Digital data is sent over a channel by changing a carrier wave. I wanted to see how each scheme works, how noise affects it, and how to recover the data with real circuit parts.",
+  did:["Wrote MATLAB code for ASK, FSK and PSK modulation and demodulation.","Built Simulink models of QPSK and QAM and added AWGN noise to see its effect on the constellation.","Designed an FSK demodulator in Proteus with op-amp bandpass filters, envelope detectors and a comparator.","Recovered a transmitted ASCII text message and checked it on the Proteus virtual terminal."],
+  result:"The demodulator recovered the transmitted message correctly on the virtual terminal.",
+  tools:["MATLAB","Simulink","Proteus"],
+  gallery:[["img/fsk-demodulator.jpg","FSK demodulator in Proteus: two op-amp bandpass filters, envelope detectors and a comparator."],["img/fsk-waveforms.jpg","Waveforms from the demodulator simulation."],["img/fsk-modulator.jpg","FSK modulator circuit."],["img/fsk-terminal.png","The recovered ASCII message on the virtual terminal."],["img/qam-block.jpg","Simulink model of QAM with an AWGN channel."],["img/qam-awgn.jpg","QAM constellation after AWGN noise (black = received, red = sent)."],["img/qpsk-awgn.jpg","QPSK constellation after AWGN noise."]]},
+ {id:"distance", title:"Touch-Activated Distance Meter", sub:"Arduino Uno · HC-SR04 · C++ · LaTeX · EEE 354", when:"May 2025 – Jul 2025",
+  blurb:"An Arduino distance meter with an ultrasonic sensor and an LCD. A touch turns measuring on and off.",
+  tags:["Arduino","C++","LaTeX","Sensors"],
+  problem:"Measure distance without a ruler, and make it easy to use with a single touch.",
+  did:["Built the meter with an Arduino Uno, an HC-SR04 ultrasonic sensor, a TTP223 touch switch and a 16x2 I2C LCD.","A touch turns measuring on and off, and the distance shows on the LCD.","Tested it against a ruler at different distances.","Wrote the report in LaTeX in IEEE format."],
+  result:"Accurate up to about 360 cm, and most stable from 2 to 300 cm.",
+  team:"Done with Md. Zuhayr Akhtab.", tools:["Arduino","C++","LaTeX"],
+  gallery:[["img/distance-29cm.jpg","Checking a short distance against a ruler."],["img/distance-360cm.jpg","Reading at the far end of the range, 360 cm."],["img/distance-touch.jpg","Waiting for a touch to start measuring."],["img/distance-circuit.jpg","Circuit diagram: ultrasonic sensor, LCD, touch switch and Arduino."]],
+  code:"https://github.com/amitkumardey138/Distance_measurement"},
+ {id:"transformer", title:"Distribution Transformer Design Program (C++)", sub:"C++ · EEE 240 Machine Design Lab", when:"Jan 2025",
+  blurb:"A C++ program that designs a distribution transformer from a student ID and the number of winding layers.",
+  tags:["C++","Engineering design"],
+  problem:"Designing a transformer by hand means many linked calculations. A program can do them all in one go and make it easy to try different inputs.",
+  did:["The program takes a student ID and the number of winding layers as input and sets the transformer's kVA rating.","It then calculates the core, the window, the LV and HV turns, the conductor sizes and the wire dimensions.","As an extra task from the teacher, our group also designed and built an inductor."],
+  tools:["C++"], code:"https://github.com/amitkumardey138/Transformer_design"},
+ {id:"fusion", title:"Brain CT–MRI Image Fusion", sub:"Python · Image processing · Group project", when:"2024 – 2025",
+  blurb:"Merging a patient's CT scan (bone detail) and MRI scan (soft-tissue detail) into one image that shows both.",
+  tags:["Python","Image processing","Medical imaging"],
+  problem:"CT shows bone well and MRI shows soft tissue well. Doctors would like to see both in a single image.",
+  did:["Built the fusion pipeline in Python with my group.","Worked under the advice of Prof. Dr. Muhammad Ahsan Ullah."],
+  tools:["Python","Image processing"],
+  status:"We stopped when we learned that paired CT and MRI scans of the same patient are confidential and not publicly available. This project is where my interest in image processing began."},
+ {id:"lightning", title:"Lightning Detector", sub:"Proteus · PCB design · Analog circuits · EEE 222", when:"Apr 2024 – May 2024",
+  blurb:"A circuit that detects lightning from its radio bursts, simulated in Proteus and made as a single-layer PCB.",
+  tags:["Proteus","PCB design","Analog circuits"],
+  problem:"Lightning gives off a burst of radio noise before and while it strikes. A simple circuit can pick that up and warn people.",
+  did:["Designed a circuit with an antenna and coils tuned to about 300 kHz.","Added a transistor amplifier (PN2222) and an LED flasher (2N4403 + NPN).","Simulated it in Proteus and made a single-layer PCB.","Built the circuit on a breadboard."],
+  team:"Done with Md. Monower Hossen Rasel and Saiful Islam Sakib.", tools:["Proteus","PCB design","Analog circuits"],
+  gallery:[["img/lightning-schematic.jpg","The detector circuit in Proteus."],["img/lightning-pcb.jpg","The single-layer PCB layout."],["img/lightning-breadboard.jpg","The circuit built on a breadboard."]]},
+ {id:"robot", title:"Football Robot – Expeditious 2023", sub:"Mechanical design · Teamwork", when:"Jul 2023",
+  blurb:"A football robot for the university category of Expeditious 2023, a national science fair by the Robo Mechatronics Association, CUET.",
+  tags:["Mechanical design","Teamwork"],
+  did:["Designed the robot's body.","Worked with a local workshop to build it.","A senior helped with the electronics."],
+  tools:["Mechanical design","Working with fabricators"]}
 ];
 
 /* ---------- print server full story ---------- */
@@ -215,17 +240,20 @@ function tagsHtml(a){return a.map(function(t){return '<span class="tag">'+t+'</s
 var grid=$('#pgrid');
 grid.innerHTML=P.map(function(p,i){
   return '<article class="card pc'+(i===0?' f':'')+'" data-open="'+p.id+'" tabindex="0" role="button">'+
-   '<h3>'+p.title+'</h3><p class="mu sm">'+p.sub+'</p><p>'+p.blurb+'</p>'+tagsHtml(p.tags)+
+   ((p.thumb||p.gallery)?'<img class="thumb" loading="lazy" src="'+(p.thumb||p.gallery[0][0])+'" alt="">':'')+'<h3>'+p.title+'</h3><p class="mu sm">'+p.sub+' · '+p.when+'</p><p>'+p.blurb+'</p>'+tagsHtml(p.tags)+
    '<span class="more">View details →</span></article>';
 }).join('');
 
 function showDetail(id){
   var p=P.filter(function(x){return x.id===id})[0]; if(!p) return;
-  var h='<button class="back" data-back>← All projects</button><h2 class="ptitle">'+p.title+'</h2><p class="mu">'+p.sub+'</p>';
+  var h='<button class="back" data-back>← All projects</button><h2 class="ptitle">'+p.title+'</h2><p class="mu">'+p.sub+' · '+p.when+'</p>';
   if(p.full){ h+=PS; }
   else{
     if(p.problem) h+='<h3 class="sec">The problem</h3><p>'+p.problem+'</p>';
     if(p.did) h+='<h3 class="sec">What I did</h3><ul>'+p.did.map(function(d){return '<li>'+d+'</li>'}).join('')+'</ul>';
+    if(p.result) h+='<h3 class="sec">Result</h3><p>'+p.result+'</p>';
+    if(p.team) h+='<h3 class="sec">Team</h3><p>'+p.team+'</p>';
+    if(p.gallery) h+='<h3 class="sec">Pictures and diagrams</h3><div class="gal">'+p.gallery.map(function(g){return '<figure><img loading="lazy" data-zoom src="'+g[0]+'" alt="'+g[1]+'"><figcaption>'+g[1]+'</figcaption></figure>'}).join('')+'</div>';
     if(p.tools) h+='<h3 class="sec">Tools</h3>'+tagsHtml(p.tools);
     if(p.status) h+='<h3 class="sec">Status</h3><p>'+p.status+'</p>';
   }
@@ -246,7 +274,11 @@ function route(){
   window.scrollTo(0,0);
 }
 function go(h){ location.hash=h; }
+var lb=document.createElement('div');lb.id='lb';lb.innerHTML='<img alt="">';document.body.appendChild(lb);
+lb.addEventListener('click',function(){lb.classList.remove('on')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
 document.addEventListener('click',function(e){
+  var z=e.target.closest('[data-zoom]'); if(z){lb.firstChild.src=z.src;lb.classList.add('on');return}
   var el=e.target.closest('[data-tab],[data-go],[data-open],[data-back]'); if(!el) return;
   if(el.dataset.tab) go(el.dataset.tab);
   else if(el.dataset.go) go(el.dataset.go);
