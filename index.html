@@ -8,7 +8,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<link rel="stylesheet" href="style.css?v=20261205">
+<link rel="stylesheet" href="style.css?v=20261205b">
 </head>
 <body>
 
@@ -140,6 +140,7 @@
 <footer>© 2026 Amit Kumar Dey · Chattogram, Bangladesh</footer>
 </main>
 
+<script src="project-details.js?v=20261205b"></script>
 <script>
 /* ---------- project data (only facts I have verified) ---------- */
 var P = [
@@ -255,9 +256,13 @@ function showDetail(id){
   var h='<button class="back" data-back>← All projects</button><h2 class="ptitle">'+p.title+'</h2><p class="mu">'+p.sub+' · '+p.when+'</p>';
   if(p.full){ h+=PS; }
   else{
+    var deep=(typeof D!=='undefined')&&D[p.id];
+    if(deep){ h+=deep; }
+    else{
     if(p.problem) h+='<h3 class="sec">The problem</h3><p>'+p.problem+'</p>';
     if(p.did) h+='<h3 class="sec">What I did</h3><ul>'+p.did.map(function(d){return '<li>'+d+'</li>'}).join('')+'</ul>';
     if(p.result) h+='<h3 class="sec">Result</h3><p>'+p.result+'</p>';
+    }
     if(p.team) h+='<h3 class="sec">Team</h3><p>'+p.team+'</p>';
     if(p.gallery) h+='<h3 class="sec">Pictures and diagrams</h3><div class="gal">'+p.gallery.map(function(g){return '<figure><img loading="lazy" data-zoom src="'+g[0]+'" alt="'+g[1]+'"><figcaption>'+g[1]+'</figcaption></figure>'}).join('')+'</div>';
     if(p.tools) h+='<h3 class="sec">Tools</h3>'+tagsHtml(p.tools);

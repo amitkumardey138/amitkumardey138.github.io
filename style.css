@@ -82,3 +82,15 @@ footer{margin:50px 0 30px;color:var(--mu);font-size:13px;border-top:1px solid va
 .gal figcaption{font-size:13px;color:var(--mu);margin-top:8px}
 #lb{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;z-index:50;cursor:zoom-out;padding:20px}
 #lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:8px;background:#fff}
+
+/* project write-ups */
+table.t{border-collapse:collapse;width:100%;margin:8px 0 14px;font-size:14px}
+table.t th,table.t td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+table.t th{background:var(--card2);font-weight:600}
+pre{background:#0f172a;color:#e2e8f0;border-radius:10px;padding:14px;overflow-x:auto;font-size:13px;line-height:1.5}
+code{font-family:Consolas,Menlo,monospace}
+p code,td code,li code{background:#eef2f8;padding:1px 5px;border-radius:4px;font-size:.92em}
+.eq{background:var(--card2);border:1px solid var(--line);border-left:3px solid var(--ac);border-radius:8px;padding:10px 14px;margin:8px 0 14px;font-size:15px;overflow-x:auto}
+ol.build{margin:6px 0 0 20px;padding:0}ol.build li{margin:6px 0}
+#pdetail h4{margin:18px 0 6px}
+.step span{min-width:26px}
