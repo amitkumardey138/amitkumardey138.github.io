@@ -38,7 +38,7 @@
       <p class="lead">Final-year Electrical and Electronic Engineering student. I work in Python, C++ and MATLAB on machine learning, signal processing and image processing, and I like turning real problems around me into working tools.</p>
       <div class="row">
         <button class="btn" data-go="projects">See my projects</button>
-        <a class="btn o" href="Amit_Kumar_Dey_CV.pdf?v=20261205">Download CV</a>
+        <a class="btn o" href="Amit_Kumar_Dey_CV.pdf?v=20261205d">Download CV</a>
         <button class="btn o" data-go="contact">Contact me</button>
       </div>
     </div>
@@ -46,7 +46,7 @@
 
   <div class="facts">
     <div><b>BSc EEE</b><span>CUET, expected 2027</span></div>
-    <div><b>Thesis</b><span>Physics-informed graph neural networks</span></div>
+    <div><b>Thesis</b><span>ML vs graph neural networks for power-grid stability</span></div>
     <div><b>IEEE CUET SPS</b><span>Organizing Secretary</span></div>
     <div><b>Looking for</b><span>Entry-level software / ML / signal and image processing roles</span></div>
   </div>
@@ -67,7 +67,7 @@
 <section id="about" class="pane">
   <h2>About me</h2>
   <p>I am in the final year of my BSc in EEE at Chittagong University of Engineering and Technology (CUET). What I enjoy most is coding and logical problem solving: machine learning, signal processing and image processing.</p>
-  <p>My BSc thesis uses physics-informed graph neural networks. I also like solving everyday problems with technology: I planned and tested a shared print server for my room, which was coded by Claude (an AI assistant) from my plan. I help run the IEEE CUET Signal Processing Society as its Organizing Secretary. I also tutor physics and math, which keeps me good at explaining things simply.</p>
+  <p>My BSc thesis fairly compares machine-learning and graph neural network models for predicting power-grid stability, with about 9,800 simulated fault scenarios. I also like solving everyday problems with technology: I planned and tested a shared print server for my room, which was coded by Claude (an AI assistant) from my plan. I help run the IEEE CUET Signal Processing Society as its Organizing Secretary. I also tutor physics and math, which keeps me good at explaining things simply.</p>
 
   <h3 class="sec">Education</h3>
   <div class="tl">
@@ -134,14 +134,14 @@
     <a class="btn o" href="https://www.facebook.com/amitkumardey138">Facebook</a>
     <a class="btn o" href="https://www.instagram.com/amitkumardey138/">Instagram</a>
     <a class="btn o" href="https://www.youtube.com/channel/UCp9XyPBnsLVJfxNYGeOVIPw">YouTube</a>
-    <a class="btn o" href="Amit_Kumar_Dey_CV.pdf?v=20261205">Download CV</a>
+    <a class="btn o" href="Amit_Kumar_Dey_CV.pdf?v=20261205d">Download CV</a>
   </div>
 </section>
 
 <footer>© 2026 Amit Kumar Dey · Chattogram, Bangladesh<br>This website was built by Claude (an AI assistant by Anthropic) from my instructions. The content, projects and choices are mine.</footer>
 </main>
 
-<script src="project-details.js?v=20261205c"></script>
+<script src="project-details.js?v=20261205d"></script>
 <script>
 /* ---------- project data (only facts I have verified) ---------- */
 var P = [
@@ -153,13 +153,12 @@ var P = [
   result:"The demodulator recovered the transmitted message correctly on the virtual terminal.",
   tools:["MATLAB","Simulink","Proteus"],
   gallery:[["img/fsk-demodulator.jpg","FSK demodulator in Proteus: two op-amp bandpass filters, envelope detectors and a comparator."],["img/fsk-waveforms.jpg","Waveforms from the demodulator simulation."],["img/fsk-modulator.jpg","FSK modulator circuit."],["img/fsk-terminal.png","The recovered ASCII message on the virtual terminal."],["img/qam-block.jpg","Simulink model of QAM with an AWGN channel."],["img/qam-awgn.jpg","QAM constellation after AWGN noise (black = received, red = sent)."],["img/qpsk-awgn.jpg","QPSK constellation after AWGN noise."]]},
- {id:"thesis", title:"Physics-Informed GNN (BSc thesis)", sub:"Graph neural networks · Python · ANDES", when:"2026 – present",
-  blurb:"Predicting whether a power grid stays stable after a fault, using a graph neural network that also respects the physics of the system.",
-  tags:["Python","GNN","Power systems","Research"],
-  problem:"Power grids with more renewable energy are harder to keep stable after a fault. Operators need a fast way to tell whether the system will stay stable or not.",
-  did:["Frame the task as stable / unstable classification on the IEEE 9-bus and 39-bus test systems.","Generate fault simulations with the ANDES power-system tool.","Compare a physics-informed graph neural network with other machine-learning models.","Test how results change at different renewable-energy levels (0%, 25%, 50%, 75%)."],
-  tools:["Python","ANDES","Google Colab","Graph neural networks"],
-  status:"In progress. A conference paper from this work is in preparation, so results and code stay private until it is reviewed."},
+ {id:"thesis", title:"ML vs Graph Neural Networks for Power-Grid Stability (BSc thesis)", sub:"Machine learning · Graph neural networks · Python · ANDES · EEE 400", when:"2026 – 2027",
+  blurb:"Testing whether graph neural networks really beat simpler machine-learning models at predicting power-grid stability, as solar and wind replace conventional generators.",
+  tags:["Machine learning","Graph neural networks","Python","Research"],
+  tools:["Python","ANDES","scikit-learn","PyTorch","Google Colab"],
+  team:"With Debajit Sarma. Supervisor: Dr. Rashed Md. Murad Hasan, Professor, Department of EEE, CUET.",
+  status:"In progress. Simulations and the model comparison are done; the thesis report is being written. Proposal presented in November 2026; completion expected before graduation (around April–May 2027). A conference paper based on this work is currently under review."},
  {id:"pcm", title:"PCM Decoder: Design, Simulation and Hardware", sub:"MATLAB · Simulink · Proteus · Arduino · EEE 368", when:"Nov 2025 – Jan 2026",
   blurb:"A Pulse Code Modulation system that turns an analog signal into bits and rebuilds it, checked in software and on real hardware.",
   tags:["MATLAB","Simulink","Proteus","Arduino"],

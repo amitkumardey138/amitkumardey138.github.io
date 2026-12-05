@@ -302,3 +302,29 @@ D.transformer = `
 <h3 class="sec">Downloads</h3>
 <p class="row"><a class="btn o" href="files/transformer_design.cpp?v=20261205" download>C++ source (.cpp)</a></p>
 `;
+
+/* ------------------------------------------------------------------ */
+D.thesis = `
+<p class="mu"><b>Full title:</b> Comparative Study of Machine-Learning and Graph Neural Network Models for Transient Stability Assessment of Renewable-Integrated IEEE 9-Bus and 39-Bus Systems</p>
+
+<h3 class="sec">The problem</h3>
+<p>When a fault hits a power grid, the generators must stay in step, or the grid can fail. Power grids are changing fast: solar and wind plants connect through inverters and have no spinning mass, so the grid has less inertia and reacts differently after a fault. Engineers check this "transient stability" with time-domain simulation, which is accurate but too slow to run for every possible fault in real time. Fast AI models could help, but which one works best, and which still works on situations it has never seen?</p>
+
+<h3 class="sec">How we approached it</h3>
+<div class="step"><span>1</span><div><b>Build the grids.</b> Two standard public test grids, IEEE 9-bus and IEEE 39-bus, modelled in Python with the open-source simulator ANDES, including inverter-based renewable plants.</div></div>
+<div class="step"><span>2</span><div><b>Check the simulator.</b> Results were compared with textbook theory, for example that the critical clearing time scales with the square root of inertia.</div></div>
+<div class="step"><span>3</span><div><b>Simulate faults.</b> About 9,800 labelled fault scenarios at four renewable shares (0%, 25%, 50%, 75%), each marked stable or unstable. The pipeline is reproducible: fixed random seed, parallel runs and automatic resume.</div></div>
+<div class="step"><span>4</span><div><b>Train five models fairly.</b> From a simple one-number rule up to SVM, neural networks (MLP) and graph neural networks (GCN) that read the grid as a network of buses and lines. Every model got the same data and the same tuning effort.</div></div>
+<div class="step"><span>5</span><div><b>Test them on harder cases.</b> Five generalisation tests: faults on lines never seen in training, an unseen part of the grid, a new renewable share, and very little training data. Differences were checked with paired Wilcoxon tests and Holm correction.</div></div>
+<div class="step"><span>6</span><div><b>Make it repeatable.</b> Step-by-step Colab notebooks rebuild the whole dataset from scratch and match the original results exactly.</div></div>
+
+<h3 class="sec">Key takeaway</h3>
+<p>Graph neural networks were the clear winners on the small grid for unseen lines. On the larger grid, a well-tuned simpler model was just as good or better in most tests. Graph models kept one real advantage: handling a whole unseen region of the grid.</p>
+<p><b>Lesson:</b> advanced AI models must always be compared against well-tuned simple baselines.</p>
+
+<h3 class="sec">Workflow</h3>
+<div class="eq">Build grid → add renewables → simulate faults → label stable / unstable → train models → test generalisation</div>
+
+<h3 class="sec">Publication</h3>
+<p>A conference paper based on this work is currently under review. Detailed result tables, the dataset and code will be shared after the review decision and with the supervisor's permission.</p>
+`;
