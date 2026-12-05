@@ -13,9 +13,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261206">
+<link rel="stylesheet" href="style.css?v=20261206b">
 </head>
 <body>
 
@@ -23,87 +21,72 @@
   <div class="wrap bar">
     <a class="brand" href="#home">Amit Kumar Dey</a>
     <nav id="tabs" role="tablist" aria-label="Sections">
-      <button role="tab" data-tab="home">About</button>
-      <button role="tab" data-tab="experience">Experience</button>
+      <button role="tab" data-tab="home">Home</button>
+      <button role="tab" data-tab="about">About</button>
       <button role="tab" data-tab="projects">Projects</button>
+      <button role="tab" data-tab="experience">Experience</button>
+      <button role="tab" data-tab="skills">Skills</button>
       <button role="tab" data-tab="publications">Publications</button>
-      <button role="tab" data-tab="labs">Lab Work</button>
       <button role="tab" data-tab="contact">Contact</button>
     </nav>
-    <button id="theme" class="themebtn" aria-label="Switch light or dark theme">Theme</button>
   </div>
 </header>
 
 <main class="wrap">
 
-<!-- HOME / ABOUT -->
+<!-- HOME -->
 <section id="home" class="pane">
-  <div class="hero2">
-    <div class="htext">
-      <h1 class="big">Amit Kumar<br>Dey</h1>
-      <p class="lead">Final-year Electrical and Electronic Engineering student at CUET, interested in machine learning, signal processing and image processing. Organizing Secretary, IEEE Signal Processing Society, CUET.</p>
-      <p class="pill"><span class="dot"></span>Open to entry-level roles in software, ML and signal/image processing, and research collaborations</p>
+  <div class="hero">
+    <img class="ph" src="photo.jpg" alt="Amit Kumar Dey">
+    <div>
+      <p class="eyebrow">EEE · CUET · Chattogram, Bangladesh</p>
+      <h1>Hi, I'm Amit.<br><span class="grad">I build things with code and signals.</span></h1>
+      <p class="lead">Final-year Electrical and Electronic Engineering student. I work in Python, C++ and MATLAB on machine learning, signal processing and image processing, and I like turning real problems around me into working tools.</p>
       <div class="row">
-        <button class="btn dark" data-go="projects">View projects</button>
-        <a class="btn ghost" href="#sec-about">About</a>
-        <a class="btn ghost" href="#sec-edu">Education</a>
-        <a class="btn ghost" href="#sec-skills">Skills</a>
-        <a class="btn ghost" href="#sec-ach">Achievements</a>
-        <a class="btn ghost" href="#sec-cv">CV</a>
+        <button class="btn" data-go="projects">See my projects</button>
+        <a class="btn o" href="Amit_Kumar_Dey_CV.pdf?v=20261206">Download CV</a>
+        <button class="btn o" data-go="contact">Contact me</button>
       </div>
     </div>
-    <canvas id="net" aria-hidden="true"></canvas>
   </div>
 
-  <div class="band" id="sec-about">
-    <h2>About</h2>
-    <div class="about2">
-      <div>
-        <p>I'm a final-year EEE student at Chittagong University of Engineering and Technology (CUET). What I enjoy most is coding and logical problem solving: machine learning, signal processing and image processing.</p>
-        <p>My BSc thesis fairly compares machine-learning and graph neural network models for predicting power-grid stability, using about 9,800 simulated fault scenarios. In course projects I have designed an FSK demodulator from an unknown signal, a PCM decoder, a lightning detector and a touch-activated distance meter, and written a transformer design program in C++.</p>
-        <p>I work in Python, C, C++ and MATLAB. Outside class I teach physics and math as a private tutor, which has funded most of my studies, and I help run the IEEE Signal Processing Society at CUET.</p>
-      </div>
-      <img class="ph2" src="photo.jpg" alt="Amit Kumar Dey">
-    </div>
-    <div class="card cvcard" id="sec-cv">
-      <h3>Curriculum Vitae</h3>
-      <p class="mu">My CV as a PDF: education, thesis, projects, experience and skills.</p>
-      <a class="btn dark" href="Amit_Kumar_Dey_CV.pdf?v=20261206">Download CV (PDF)</a>
-    </div>
+  <div class="facts">
+    <div><b>BSc EEE</b><span>CUET, expected 2027</span></div>
+    <div><b>Thesis</b><span>ML vs graph neural networks for power-grid stability</span></div>
+    <div><b>IEEE CUET SPS</b><span>Organizing Secretary</span></div>
+    <div><b>Looking for</b><span>Entry-level software / ML / signal and image processing roles</span></div>
   </div>
 
-  <div class="band alt" id="sec-edu">
-    <h2>Education</h2>
-    <div class="edu">
-      <div><div><b>B.Sc. in Electrical and Electronic Engineering</b><span>Chittagong University of Engineering and Technology (CUET)</span><span>CGPA 3.15 / 4.00 · Technical Scholarship, awarded three times</span><span>Thesis: Comparative Study of Machine-Learning and Graph Neural Network Models for Transient Stability Assessment of Renewable-Integrated IEEE 9-Bus and 39-Bus Systems</span><span>Supervisor: Dr. Rashed Md. Murad Hasan, Professor, Department of EEE, CUET</span></div><em>2023 – 2027</em></div>
-      <div><div><b>Higher Secondary Certificate (HSC), Science</b><span>Sabujbagh Government College, Dhaka · GPA 5.00 / 5.00</span></div><em>2021</em></div>
-      <div><div><b>Secondary School Certificate (SSC), Science</b><span>Motijheel Model School &amp; College, Dhaka · GPA 4.89 / 5.00</span></div><em>2019</em></div>
+  <h2>Featured project</h2>
+  <article class="card feat" data-open="fsk" tabindex="0" role="button">
+    <div>
+      <h3>FSK Demodulator and Digital Modulation</h3>
+      <p class="mu">MATLAB · Simulink · Proteus · Signal processing</p>
+      <p>Given an unknown FSK signal, I found its two tones (757 Hz and 952 Hz) with MATLAB, designed two narrow op-amp bandpass filters (Q = 13), and built a demodulator in Proteus that recovered the hidden text message. Also ASK, FSK and PSK in MATLAB, and QPSK and QAM with noise in Simulink.</p>
+      <span class="more">Read the full write-up →</span>
     </div>
+    <img src="img/fsk-demodulator.jpg" alt="FSK demodulator circuit in Proteus">
+  </article>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="pane">
+  <h2>About me</h2>
+  <p>I am in the final year of my BSc in EEE at Chittagong University of Engineering and Technology (CUET). What I enjoy most is coding and logical problem solving: machine learning, signal processing and image processing.</p>
+  <p>My BSc thesis fairly compares machine-learning and graph neural network models for predicting power-grid stability, with about 9,800 simulated fault scenarios. I also like solving everyday problems with technology: I planned and tested a shared print server for my room, which was coded by Claude (an AI assistant) from my plan. I help run the IEEE CUET Signal Processing Society as its Organizing Secretary. I also tutor physics and math, which keeps me good at explaining things simply.</p>
+
+  <h3 class="sec">Education</h3>
+  <div class="tl">
+    <div><b>BSc in Electrical and Electronic Engineering</b><span class="mu">CUET, Chattogram · 2023 – expected 2027 · CGPA 3.15 / 4.00</span><span class="mu">Technical Scholarship, awarded three times</span></div>
+    <div><b>HSC (Science)</b><span class="mu">Sabujbagh Government College, Dhaka · 2021 · GPA 5.00 / 5.00</span></div>
+    <div><b>SSC (Science)</b><span class="mu">Motijheel Model School &amp; College, Dhaka · 2019 · GPA 4.89 / 5.00</span></div>
   </div>
 
-  <div class="band" id="sec-skills">
-    <h2>Skills</h2>
-    <div class="skcols">
-      <div><h4>Programming</h4><p>Python<br>C, C++<br>MATLAB</p></div>
-      <div><h4>Signals, images and ML</h4><p>Signal processing<br>Image processing<br>Machine learning (basics)<br>Digital modulation (ASK, FSK, PSK, QPSK, QAM)</p></div>
-      <div><h4>Circuit and simulation</h4><p>Simulink<br>Proteus<br>PSpice<br>ADS<br>AWR Microwave Office</p></div>
-      <div><h4>Hardware</h4><p>Arduino<br>PIC microcontroller<br>PCB design</p></div>
-      <div><h4>Presentation and office</h4><p>PowerPoint (advanced, self-taught)<br>MS Word, Excel</p></div>
-      <div><h4>Languages</h4><p>Bengali (native)<br>English<br>Hindi</p></div>
-    </div>
-  </div>
+  <h3 class="sec">What I am looking for</h3>
+  <p>An entry-level, full-time role (or internship) in software, machine learning, or signal and image processing, where I can keep learning fast and build things that get used.</p>
 
-  <div class="band alt" id="sec-ach">
-    <h2>Achievements</h2>
-    <ul class="ach">
-      <li>CUET Technical Scholarship, awarded three times</li>
-      <li>GPA 5.00 / 5.00 in HSC (Science)</li>
-      <li>Organizing Secretary, IEEE Signal Processing Society, CUET (2026), after serving as Publicity Coordinator of the IEEE CUET Student Branch</li>
-      <li>IEEE international member, 2026</li>
-      <li>Built a football robot for Expeditious 2023, a national science fair by the Robo Mechatronics Association, CUET</li>
-      <li>Completed the CUET 9 km mini-marathon</li>
-    </ul>
-  </div>
+  <h3 class="sec">Beyond engineering</h3>
+  <p>Table tennis, running (I ran the CUET 9 km mini-marathon), and games.</p>
 </section>
 
 <!-- PROJECTS -->
@@ -133,50 +116,60 @@
   </div>
 </section>
 
-<!-- PUBLICATIONS -->
-<section id="publications" class="pane">
-  <h2>Publications</h2>
-  <div class="edu">
-    <div><div><b>Conference paper based on my BSc thesis</b><span>Machine-learning and graph neural network models for transient stability assessment of renewable-integrated power systems. With Debajit Sarma and Dr. Rashed Md. Murad Hasan.</span><span class="status">Under review (double-blind). Title and venue will be added after the decision.</span></div><em>2026</em></div>
-  </div>
-  <p class="mu sm">Read about the thesis on its <a href="#projects/thesis">project page</a>.</p>
-</section>
-
-<!-- LAB WORK -->
-<section id="labs" class="pane">
-  <h2>Lab work</h2>
-  <p class="mu">Course lab work behind my projects. Full write-ups and files are on each project page.</p>
-  <div class="labs">
-    <div class="card"><p class="code">EEE 474 · Telecommunication</p><h3>Digital modulation and demodulation</h3>
-      <ul><li>ASK, FSK and PSK modulation and correlation receivers in MATLAB</li><li>QPSK and QAM through an AWGN channel in Simulink, with constellation diagrams</li><li>FSK audio demodulator in Proteus: MFB bandpass filters, envelope detectors, comparator and UART terminal</li></ul>
-      <a href="#projects/fsk">Project page →</a></div>
-    <div class="card"><p class="code">EEE 368 · Electronic Communication</p><h3>Analog and pulse modulation</h3>
-      <ul><li>Amplitude modulation: under-modulation, 100% modulation and over-modulation</li><li>PCM encoder and decoder in Simulink and Proteus, with a hardware build</li></ul>
-      <a href="#projects/pcm">Project page →</a></div>
-    <div class="card"><p class="code">EEE 354 · Measurement and Instrumentation</p><h3>Microcontrollers and sensors</h3>
-      <ul><li>PIC microcontroller in C (mikroC): LED blinking, LCD interfacing and an LCD timing task</li><li>Timer0 module for pulse counting</li><li>Touch-activated ultrasonic distance meter with Arduino</li></ul>
-      <a href="#projects/distance">Project page →</a></div>
-    <div class="card"><p class="code">EEE 240 · Machine Design</p><h3>Transformer design</h3>
-      <ul><li>Full three-phase distribution transformer design as a C++ program</li><li>Designed and built an inductor (group task)</li></ul>
-      <a href="#projects/transformer">Project page →</a></div>
-    <div class="card"><p class="code">EEE 222 · Electronic Shop Practice</p><h3>Analog circuits and PCB</h3>
-      <ul><li>PCB layout practice in Proteus</li><li>Lightning detector: simulation, build and single-layer PCB</li></ul>
-      <a href="#projects/lightning">Project page →</a></div>
+<!-- SKILLS -->
+<section id="skills" class="pane">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>Programming</h3><span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span><span class="tag">MATLAB</span></div>
+    <div class="card"><h3>Signals, images and ML</h3><span class="tag">Signal processing</span><span class="tag">Image processing</span><span class="tag">Machine learning (basics)</span></div>
+        <div class="card"><h3>Engineering tools</h3><span class="tag">Simulink</span><span class="tag">Arduino</span><span class="tag">PCB design</span><span class="tag">Proteus</span><span class="tag">PSpice</span></div>
+    <div class="card"><h3>Presentation design</h3><span class="tag">PowerPoint (advanced)</span><span class="tag">Slide design</span><p class="mu sm">Self-taught before university and practised a lot since.</p></div>
+    <div class="card"><h3>Everyday tools</h3><span class="tag">MS Word</span><span class="tag">MS Excel</span></div>
+    <div class="card"><h3>Languages</h3><span class="tag">Bengali</span><span class="tag">English</span><span class="tag">Hindi</span></div>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact" class="pane">
   <h2>Contact</h2>
-  <p>I am open to entry-level roles, internships and research collaboration. The fastest way to reach me is email.</p>
-  <div class="row">
-    <a class="btn" href="mailto:amitkumardey138@gmail.com">amitkumardey138@gmail.com</a>
-    <a class="btn o" href="https://www.linkedin.com/in/amitkumardey138">LinkedIn</a>
-    <a class="btn o" href="https://github.com/amitkumardey138">GitHub</a>
-    <a class="btn o" href="https://www.facebook.com/amitkumardey138">Facebook</a>
-    <a class="btn o" href="https://www.instagram.com/amitkumardey138/">Instagram</a>
-    <a class="btn o" href="https://www.youtube.com/channel/UCp9XyPBnsLVJfxNYGeOVIPw">YouTube</a>
-    <a class="btn o" href="Amit_Kumar_Dey_CV.pdf?v=20261206">Download CV</a>
+  <p>Open to entry-level roles in software, machine learning and signal/image processing, internships and research collaborations. Feel free to reach out. References are available on request.</p>
+
+  <div class="cgrid">
+    <div class="cbox">
+      <p class="clabel">Email</p>
+      <div class="cline"><span class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3" fill="#ea4335"/><path d="M4 7l8 6 8-6" fill="none" stroke="#fff" stroke-width="2"/></svg></span><a href="mailto:amitkumardey138@gmail.com">amitkumardey138@gmail.com</a>
+        <button class="copy" data-copy="amitkumardey138@gmail.com" aria-label="Copy email address">Copy</button></div>
+    </div>
+    <div class="cbox">
+      <p class="clabel">Location</p>
+      <div class="cline">Chattogram, Bangladesh <span class="mu sm">(moving to Dhaka after graduation, 2027)</span></div>
+    </div>
+    <div class="cbox">
+      <p class="clabel">Portfolio</p>
+      <div class="cline"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#1d5fd1"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.4"/></svg></span><a href="https://amitkumardey138.github.io">amitkumardey138.github.io</a></div>
+    </div>
+  </div>
+
+  <p class="clabel" style="margin-top:26px">Find me on</p>
+  <div class="chips">
+    <a class="chip" href="mailto:amitkumardey138@gmail.com"><span class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3" fill="#ea4335"/><path d="M4 7l8 6 8-6" fill="none" stroke="#fff" stroke-width="2"/></svg></span>Email</a>
+    <a class="chip" href="https://www.linkedin.com/in/amitkumardey138" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#0a66c2"/><text x="12" y="17" text-anchor="middle" font-family="Arial" font-weight="700" font-size="13" fill="#fff">in</text></svg></span>LinkedIn</a>
+    <a class="chip" href="https://github.com/amitkumardey138" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#1f2328"/><text x="12" y="16" text-anchor="middle" font-family="Arial" font-weight="700" font-size="9" fill="#fff">GH</text></svg></span>GitHub</a>
+    <a class="chip" href="https://www.facebook.com/amitkumardey138" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#1877f2"/><text x="13" y="19" text-anchor="middle" font-family="Arial" font-weight="700" font-size="17" fill="#fff">f</text></svg></span>Facebook</a>
+    <a class="chip" href="https://www.instagram.com/amitkumardey138/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".45" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect width="24" height="24" rx="6" fill="url(#igg)"/><rect x="6" y="6" width="12" height="12" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.3" cy="7.7" r="1" fill="#fff"/></svg></span>Instagram</a>
+    <a class="chip" href="https://www.youtube.com/channel/UCp9XyPBnsLVJfxNYGeOVIPw" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="5" fill="#ff0000"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg></span>YouTube</a>
+    <a class="chip" href="Amit_Kumar_Dey_CV.pdf?v=20261206"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3" fill="#0a7d68"/><path d="M8 8h8M8 12h8M8 16h5" stroke="#fff" stroke-width="1.8"/></svg></span>Download CV</a>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications" class="pane">
+  <h2>Publications</h2>
+  <div class="tl">
+    <div><b>Conference paper based on my BSc thesis</b><span class="mu">With Debajit Sarma and Dr. Rashed Md. Murad Hasan · 2026</span>
+      <p>Machine-learning and graph neural network models for transient stability assessment of renewable-integrated power systems.</p>
+      <p><span class="tag">Under review (double-blind)</span></p>
+      <p class="mu sm">The title and venue will be added after the review decision. Read about the work on the <a href="#projects/thesis">thesis page</a>.</p></div>
   </div>
 </section>
 
@@ -318,11 +311,9 @@ function showDetail(id){
 function showList(){ $('#pdetail').hidden=true; $('#plist').hidden=false; }
 
 /* ---------- tabs via hash: #home, #projects, #projects/print-server ---------- */
-var TABS=['home','projects','experience','publications','labs','contact'];
+var TABS=['home','about','projects','experience','skills','publications','contact'];
 function route(){
   var parts=(location.hash||'#home').slice(1).split('/');
-  if(parts[0].indexOf('sec-')===0){var el=document.getElementById(parts[0]); $$('.pane').forEach(function(s){s.classList.toggle('on',s.id==='home')}); if(el) el.scrollIntoView(); return;}
-  if(parts[0]==='about'||parts[0]==='skills') parts[0]='home';
   var t=TABS.indexOf(parts[0])>-1?parts[0]:'home';
   $$('.pane').forEach(function(s){s.classList.toggle('on',s.id===t)});
   $$('#tabs button').forEach(function(b){var a=b.dataset.tab===t;b.classList.toggle('active',a);b.setAttribute('aria-selected',a)});
@@ -347,20 +338,9 @@ document.addEventListener('keydown',function(e){
 window.addEventListener('hashchange',route); route();
 </script>
 <script>
-/* theme switch (remembers choice) */
-(function(){var k='akd-theme';try{var t=localStorage.getItem(k);if(t)document.documentElement.dataset.theme=t}catch(e){}
-document.getElementById('theme').addEventListener('click',function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem(k,n)}catch(e){}});})();
-/* animated graph network in the hero: nodes = buses, edges = lines */
-(function(){var c=document.getElementById('net');if(!c)return;var x=c.getContext('2d'),N=170,P=[],E=[],a=0,R=matchMedia('(prefers-reduced-motion: reduce)').matches;
-for(var i=0;i<N;i++){var u=Math.random()*2-1,th=Math.random()*6.283,r=Math.sqrt(1-u*u);P.push([r*Math.cos(th),u,r*Math.sin(th),Math.random()<.08])}
-for(i=0;i<N;i++){var d=P.map(function(q,j){return[(q[0]-P[i][0])**2+(q[1]-P[i][1])**2+(q[2]-P[i][2])**2,j]}).sort(function(m,n){return m[0]-n[0]});for(var k=1;k<4;k++)if(i<d[k][1])E.push([i,d[k][1]])}
-function size(){var b=c.getBoundingClientRect(),s=devicePixelRatio||1;c.width=b.width*s;c.height=b.height*s;x.setTransform(s,0,0,s,0,0)}
-function draw(){var b=c.getBoundingClientRect(),w=b.width,h=b.height,S=Math.min(w*.5,h*.62),ca=Math.cos(a),sa=Math.sin(a),dk=document.documentElement.dataset.theme==='dark';
-x.clearRect(0,0,w,h);var Q=P.map(function(p){var X=p[0]*ca+p[2]*sa,Z=-p[0]*sa+p[2]*ca,Y=p[1]*Math.cos(.35)-Z*Math.sin(.35),Z2=p[1]*Math.sin(.35)+Z*Math.cos(.35),f=1/(1.9-Z2*.6);return[w/2+X*S*f,h/2+Y*S*f,Z2,p[3]]});
-x.lineWidth=1;E.forEach(function(e){var A=Q[e[0]],B=Q[e[1]];x.strokeStyle=dk?'rgba(120,170,220,'+(.12+.18*(A[2]+1)/2)+')':'rgba(15,90,110,'+(.08+.17*(A[2]+1)/2)+')';x.beginPath();x.moveTo(A[0],A[1]);x.lineTo(B[0],B[1]);x.stroke()});
-Q.slice().sort(function(m,n){return m[2]-n[2]}).forEach(function(q){var r=2.2+4.5*(q[2]+1)/2;x.fillStyle=q[3]?'rgba(214,120,40,.95)':(dk?'rgba(90,170,200,':'rgba(20,110,120,')+(.35+.6*(q[2]+1)/2)+')';x.beginPath();x.arc(q[0],q[1],r,0,6.283);x.fill()});
-if(!R){a+=.003;requestAnimationFrame(draw)}}
-addEventListener('resize',size);size();draw();})();
+document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;
+ var t=b.dataset.copy,done=function(){b.textContent='Copied';b.classList.add('ok');setTimeout(function(){b.textContent='Copy';b.classList.remove('ok')},1500)};
+ if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){prompt('Copy the address:',t)})}else{prompt('Copy the address:',t)}});
 </script>
 </body>
 </html>
