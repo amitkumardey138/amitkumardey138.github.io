@@ -94,3 +94,4 @@ p code,td code,li code{background:#eef2f8;padding:1px 5px;border-radius:4px;font
 ol.build{margin:6px 0 0 20px;padding:0}ol.build li{margin:6px 0}
 #pdetail h4{margin:18px 0 6px}
 .step span{min-width:26px}
+.card.note{background:#fff8e6;border-color:#f1d58a;margin:6px 0 18px;font-size:15px}

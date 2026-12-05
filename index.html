@@ -8,7 +8,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<link rel="stylesheet" href="style.css?v=20261205b">
+<link rel="stylesheet" href="style.css?v=20261205c">
 </head>
 <body>
 
@@ -52,14 +52,14 @@
   </div>
 
   <h2>Featured project</h2>
-  <article class="card feat" data-open="print-server" tabindex="0" role="button">
+  <article class="card feat" data-open="fsk" tabindex="0" role="button">
     <div>
-      <h3>Wi-Fi and Telegram Print Server</h3>
-      <p class="mu">Python · Flask · Telegram Bot API · Google Apps Script</p>
-      <p>An old laptop and a USB printer, turned into a shared print server. Anyone in our room prints from a phone over Wi-Fi or Telegram, even two-sided on a one-sided printer, and the ink cost is split fairly by what each person prints.</p>
-      <span class="more">Read the full story →</span>
+      <h3>FSK Demodulator and Digital Modulation</h3>
+      <p class="mu">MATLAB · Simulink · Proteus · Signal processing</p>
+      <p>Given an unknown FSK signal, I found its two tones (757 Hz and 952 Hz) with MATLAB, designed two narrow op-amp bandpass filters (Q = 13), and built a demodulator in Proteus that recovered the hidden text message. Also ASK, FSK and PSK in MATLAB, and QPSK and QAM with noise in Simulink.</p>
+      <span class="more">Read the full write-up →</span>
     </div>
-    <img src="print-demo.jpg" alt="Print server web page (demo data)">
+    <img src="img/fsk-demodulator.jpg" alt="FSK demodulator circuit in Proteus">
   </article>
 </section>
 
@@ -67,7 +67,7 @@
 <section id="about" class="pane">
   <h2>About me</h2>
   <p>I am in the final year of my BSc in EEE at Chittagong University of Engineering and Technology (CUET). What I enjoy most is coding and logical problem solving: machine learning, signal processing and image processing.</p>
-  <p>My BSc thesis uses physics-informed graph neural networks. Outside class I build tools that solve problems around me, like the print server my roommates and I use every day, and I help run the IEEE CUET Signal Processing Society as its Organizing Secretary. I also tutor physics and math, which keeps me good at explaining things simply.</p>
+  <p>My BSc thesis uses physics-informed graph neural networks. I also like solving everyday problems with technology: I planned and tested a shared print server for my room, which was coded by Claude (an AI assistant) from my plan. I help run the IEEE CUET Signal Processing Society as its Organizing Secretary. I also tutor physics and math, which keeps me good at explaining things simply.</p>
 
   <h3 class="sec">Education</h3>
   <div class="tl">
@@ -87,7 +87,8 @@
 <section id="projects" class="pane">
   <div id="plist">
     <h2>Projects</h2>
-    <p class="mu">Click a project to see the problem, what I built, and the tools.</p>
+    <p class="mu">Click a project to see the problem, how it works, and who did what.</p>
+    <div class="card note"><b>Honest note on who made what.</b> Course projects were done by me, or by me with the teammates named on each page. The <b>print server</b> and <b>this website</b> were built by <b>Claude</b>, an AI assistant by Anthropic: I gave the idea, the features and the content, and tested them; Claude wrote the code. The longer project write-ups were drafted by Claude from my own lab reports and checked by me.</div>
     <div class="grid" id="pgrid"></div>
   </div>
   <div id="pdetail" hidden></div>
@@ -113,11 +114,10 @@
 <section id="skills" class="pane">
   <h2>Skills</h2>
   <div class="grid">
-    <div class="card"><h3>Programming</h3><span class="tag">Python</span><span class="tag">C++</span><span class="tag">MATLAB</span></div>
-    <div class="card"><h3>ML, signals and images</h3><span class="tag">Machine learning</span><span class="tag">Graph neural networks</span><span class="tag">Image processing</span><span class="tag">Image fusion</span><span class="tag">Computer vision</span></div>
-    <div class="card"><h3>Web and automation</h3><span class="tag">Flask</span><span class="tag">Telegram Bot API</span><span class="tag">Google Apps Script</span><span class="tag">SQLite</span></div>
-    <div class="card"><h3>Engineering tools</h3><span class="tag">Simulink</span><span class="tag">Arduino</span><span class="tag">PCB design</span><span class="tag">Proteus</span><span class="tag">PSpice</span></div>
-    <div class="card"><h3>Everyday tools</h3><span class="tag">Git / GitHub</span><span class="tag">MS Office</span><span class="tag">LaTeX</span></div>
+    <div class="card"><h3>Programming</h3><span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span><span class="tag">MATLAB</span></div>
+    <div class="card"><h3>Signals, images and ML</h3><span class="tag">Signal processing</span><span class="tag">Image processing</span><span class="tag">Machine learning (basics)</span></div>
+        <div class="card"><h3>Engineering tools</h3><span class="tag">Simulink</span><span class="tag">Arduino</span><span class="tag">PCB design</span><span class="tag">Proteus</span><span class="tag">PSpice</span></div>
+    <div class="card"><h3>Everyday tools</h3><span class="tag">MS Office</span></div>
     <div class="card"><h3>Languages</h3><span class="tag">Bengali</span><span class="tag">English</span><span class="tag">Hindi</span></div>
   </div>
 </section>
@@ -137,17 +137,21 @@
   </div>
 </section>
 
-<footer>© 2026 Amit Kumar Dey · Chattogram, Bangladesh</footer>
+<footer>© 2026 Amit Kumar Dey · Chattogram, Bangladesh<br>This website was built by Claude (an AI assistant by Anthropic) from my instructions. The content, projects and choices are mine.</footer>
 </main>
 
-<script src="project-details.js?v=20261205b"></script>
+<script src="project-details.js?v=20261205c"></script>
 <script>
 /* ---------- project data (only facts I have verified) ---------- */
 var P = [
- {id:"print-server", title:"Wi-Fi and Telegram Print Server", sub:"Python · Flask · Telegram Bot API · Google Apps Script", when:"Nov 2026 – present",
-  blurb:"A shared printer made smart: print from any phone over Wi-Fi or Telegram, two-sided on a one-sided printer, with fair cost sharing.",
-  tags:["Python","Flask","Telegram","Google Sheets"],
-  thumb:"print-demo.jpg", code:"https://github.com/amitkumardey138/wifi-telegram-print-server", full:true},
+ {id:"fsk", title:"Digital Modulation and FSK Demodulator", sub:"MATLAB · Simulink · Proteus · EEE 474", when:"Jun 2026 – Aug 2026",
+  blurb:"ASK, FSK and PSK in MATLAB, QPSK and QAM in Simulink with noise, and an FSK demodulator designed in Proteus that recovers a text message.",
+  tags:["MATLAB","Simulink","Proteus","Telecommunication"],
+  problem:"Digital data is sent over a channel by changing a carrier wave. I wanted to see how each scheme works, how noise affects it, and how to recover the data with real circuit parts.",
+  did:["Wrote MATLAB code for ASK, FSK and PSK modulation and demodulation.","Built Simulink models of QPSK and QAM and added AWGN noise to see its effect on the constellation.","Designed an FSK demodulator in Proteus with op-amp bandpass filters, envelope detectors and a comparator.","Recovered a transmitted ASCII text message and checked it on the Proteus virtual terminal."],
+  result:"The demodulator recovered the transmitted message correctly on the virtual terminal.",
+  tools:["MATLAB","Simulink","Proteus"],
+  gallery:[["img/fsk-demodulator.jpg","FSK demodulator in Proteus: two op-amp bandpass filters, envelope detectors and a comparator."],["img/fsk-waveforms.jpg","Waveforms from the demodulator simulation."],["img/fsk-modulator.jpg","FSK modulator circuit."],["img/fsk-terminal.png","The recovered ASCII message on the virtual terminal."],["img/qam-block.jpg","Simulink model of QAM with an AWGN channel."],["img/qam-awgn.jpg","QAM constellation after AWGN noise (black = received, red = sent)."],["img/qpsk-awgn.jpg","QPSK constellation after AWGN noise."]]},
  {id:"thesis", title:"Physics-Informed GNN (BSc thesis)", sub:"Graph neural networks · Python · ANDES", when:"2026 – present",
   blurb:"Predicting whether a power grid stays stable after a fault, using a graph neural network that also respects the physics of the system.",
   tags:["Python","GNN","Power systems","Research"],
@@ -164,14 +168,6 @@ var P = [
   team:"Team of 4 with Md. Monower Hossen Rasel, Saiful Islam Sakib and Md. Zuhayr Akhtab. My part: the presentation slides.",
   tools:["MATLAB","Simulink","Proteus","Arduino"],
   gallery:[["img/pcm-decoder-blocks.jpg","Inside the PCM decoder: bit-to-integer converter, uniform decoder and low-pass filter."],["img/pcm-simulink.jpg","Simulink result: original sine (top), PCM bit stream (middle), rebuilt signal (bottom)."],["img/pcm-proteus-circuit.jpg","Proteus circuit: Arduino Uno makes a PWM signal that goes through a low-pass filter."],["img/pcm-proteus-scope.jpg","Proteus oscilloscope: original sine, digital bits and the rebuilt signal."],["img/pcm-hardware.jpg","The hardware version on a breadboard with an Arduino."]]},
- {id:"fsk", title:"Digital Modulation and FSK Demodulator", sub:"MATLAB · Simulink · Proteus · EEE 474", when:"Jun 2026 – Aug 2026",
-  blurb:"ASK, FSK and PSK in MATLAB, QPSK and QAM in Simulink with noise, and an FSK demodulator designed in Proteus that recovers a text message.",
-  tags:["MATLAB","Simulink","Proteus","Telecommunication"],
-  problem:"Digital data is sent over a channel by changing a carrier wave. I wanted to see how each scheme works, how noise affects it, and how to recover the data with real circuit parts.",
-  did:["Wrote MATLAB code for ASK, FSK and PSK modulation and demodulation.","Built Simulink models of QPSK and QAM and added AWGN noise to see its effect on the constellation.","Designed an FSK demodulator in Proteus with op-amp bandpass filters, envelope detectors and a comparator.","Recovered a transmitted ASCII text message and checked it on the Proteus virtual terminal."],
-  result:"The demodulator recovered the transmitted message correctly on the virtual terminal.",
-  tools:["MATLAB","Simulink","Proteus"],
-  gallery:[["img/fsk-demodulator.jpg","FSK demodulator in Proteus: two op-amp bandpass filters, envelope detectors and a comparator."],["img/fsk-waveforms.jpg","Waveforms from the demodulator simulation."],["img/fsk-modulator.jpg","FSK modulator circuit."],["img/fsk-terminal.png","The recovered ASCII message on the virtual terminal."],["img/qam-block.jpg","Simulink model of QAM with an AWGN channel."],["img/qam-awgn.jpg","QAM constellation after AWGN noise (black = received, red = sent)."],["img/qpsk-awgn.jpg","QPSK constellation after AWGN noise."]]},
  {id:"distance", title:"Touch-Activated Distance Meter", sub:"Arduino Uno · HC-SR04 · C++ · LaTeX · EEE 354", when:"May 2025 – Jul 2025",
   blurb:"An Arduino distance meter with an ultrasonic sensor and an LCD. A touch turns measuring on and off.",
   tags:["Arduino","C++","LaTeX","Sensors"],
@@ -206,14 +202,19 @@ var P = [
   tags:["Mechanical design","Teamwork"],
   did:["Designed the robot's body.","Worked with a local workshop to build it.","A senior helped with the electronics."],
   tools:["Mechanical design","Working with fabricators"],
-  gallery:[["img/robot-side.jpg","Side view of the finished robot"],["img/robot-side-outdoor.jpg","Robot with its front plate"],["img/robot-top.jpg","Top view: motors, wheels and wiring"],["img/robot-top-open.jpg","Top view with the front plate"],["img/robot-wiring.jpg","Electronics and wiring close-up"]]}
+  gallery:[["img/robot-side.jpg","Side view of the finished robot"],["img/robot-side-outdoor.jpg","Robot with its front plate"],["img/robot-top.jpg","Top view: motors, wheels and wiring"],["img/robot-top-open.jpg","Top view with the front plate"],["img/robot-wiring.jpg","Electronics and wiring close-up"]]},
+ {id:"print-server", title:"Wi-Fi and Telegram Print Server", sub:"Built with Claude (AI) · I planned and tested it", when:"Nov 2026 – present",
+  blurb:"A shared printer made smart: print from any phone over Wi-Fi or Telegram, two-sided on a one-sided printer, with fair cost sharing.",
+  tags:["AI-assisted build","Product planning","Testing"],
+  thumb:"print-demo.jpg", code:"https://github.com/amitkumardey138/wifi-telegram-print-server", full:true}
 ];
 
 /* ---------- print server full story ---------- */
 var PS = '\
+<div class="card note"><b>Who made this.</b> The code was written by <b>Claude</b>, an AI assistant by Anthropic. <b>My part:</b> the idea; the full feature list (two-sided on a one-sided printer, booklet mode, smart colour, who-pays cost split, admin approval); design decisions; testing every version in real use with my roommates; reporting bugs; and setting it up and running it on our laptop. I do not claim Flask, Telegram Bot API or Google Apps Script as my own skills.</div>\
 <h3 class="sec">The problem</h3>\
 <p>In our shared room we had one cheap one-sided USB printer. Printing meant plugging in a cable, waiting your turn, flipping pages by hand, and arguing about who owes how much ink. I wanted anyone to print from their phone, and the cost to be fair and recorded.</p>\
-<h3 class="sec">What I built</h3>\
+<h3 class="sec">What it does</h3>\
 <p>An old Windows laptop now runs a server connected to the printer. People print from a web page on the room\'s Wi-Fi, or send files to a Telegram bot from anywhere (for example, forward a PDF from WhatsApp). The server prepares the pages, prints them, shows live progress, and logs who printed what.</p>\
 <h3 class="sec">What makes it different</h3>\
 <div class="grid">\
@@ -236,7 +237,7 @@ var PS = '\
 <img class="sh" src="print-architecture.jpg" alt="Architecture diagram of the print server"><div class="cap">Simplified architecture (illustration).</div>\
 <h3 class="sec">The web page</h3>\
 <img class="sh" style="max-width:380px" src="print-demo.jpg" alt="Print server web page with demo data"><div class="cap">The real web page, shown with demo data (no real names or files).</div>\
-<h3 class="sec">Tools used</h3>\
+<h3 class="sec">Technology used (by Claude)</h3>\
 <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Waitress</span><span class="tag">pypdf</span><span class="tag">Pillow</span><span class="tag">pywin32</span><span class="tag">SumatraPDF</span><span class="tag">LibreOffice</span><span class="tag">Telegram Bot API</span><span class="tag">Google Apps Script</span><span class="tag">SQLite</span>';
 
 /* ---------- rendering ---------- */
@@ -246,7 +247,7 @@ function tagsHtml(a){return a.map(function(t){return '<span class="tag">'+t+'</s
 
 var grid=$('#pgrid');
 grid.innerHTML=P.map(function(p,i){
-  return '<article class="card pc'+(i===0?' f':'')+'" data-open="'+p.id+'" tabindex="0" role="button">'+
+  return '<article class="card pc'+(p.id==='fsk'?' f':'')+'" data-open="'+p.id+'" tabindex="0" role="button">'+
    ((p.thumb||p.gallery)?'<img class="thumb" loading="lazy" src="'+(p.thumb||p.gallery[0][0])+'" alt="">':'')+'<h3>'+p.title+'</h3><p class="mu sm">'+p.sub+' · '+p.when+'</p><p>'+p.blurb+'</p>'+tagsHtml(p.tags)+
    '<span class="more">View details →</span></article>';
 }).join('');
