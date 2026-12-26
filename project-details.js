@@ -333,28 +333,39 @@ D.thesis = `
 D["own-scan"] = `
 <div class="card note"><b>Who made this.</b> The code was written by <b>Claude</b>, an AI assistant by Anthropic. <b>My part:</b> the idea; the feature list; choosing the designs; giving 99 of my own page photos to improve the page finder; testing versions on my phone (CMF Phone 2 Pro) and reporting what was wrong. I do not claim Kotlin or C++ image processing as my own skills.</div>
 
+<h3 class="sec">At a glance</h3>
+<table class="t">
+<tr><th>Version</th><td>2.0 (26 Dec 2026)</td></tr>
+<tr><th>Platform</th><td>Android, with a small Windows app for backed-up scans</td></tr>
+<tr><th>Status</th><td>Being tested on my phone. A personal app, not on the Play Store. The source code and APK are not published yet.</td></tr>
+<tr><th>Made by</th><td>Planned and tested by me, coded by Claude (AI)</td></tr>
+<tr><th>Based on</th><td>The page-detection model started from the open-source app <a href="https://github.com/egdels/makeacopy">MakeACopy</a> (Apache 2.0)</td></tr></table>
+
 <h3 class="sec">The problem</h3>
-<p>I scan books, notes and question papers often. The popular scanner apps do it well, but they come with ads, logins and extra features I never use. I wanted only the good parts: accurate auto-crop, a clean "Magic Color" look and quick PDF sharing.</p>
+<p>I wanted a scanner like the popular ones, but with only the parts I need: good auto-crop, a clean "Magic Color" look and quick PDF sharing. No ads, no login and no watermark.</p>
 
 <h3 class="sec">What it does</h3>
 <div class="grid">
 <div class="card"><h4>Auto-crop</h4><p>Finds the page and straightens it, including curved book pages. The corners can be dragged by hand with a magnifier.</p></div>
-<div class="card"><h4>Magic Color</h4><p>White paper, dark ink and bright colours, with a strength slider. Also Original, No Shadow, Grayscale and B&amp;W.</p></div>
-<div class="card"><h4>Auto photo and auto-rotate</h4><p>Takes the photo when the phone is steady, and turns sideways pages upright.</p></div>
-<div class="card"><h4>Finger removal</h4><p>Cleans fingers from the page edge, with Undo and an Erase tool. If a finger covers writing, it suggests a retake.</p></div>
+<div class="card"><h4>Magic Color</h4><p>A clean look with a strength slider. Also Original, No Shadow, Grayscale and B&amp;W.</p></div>
+<div class="card"><h4>Auto photo</h4><p>Takes the picture when the phone is steady and the whole page is visible.</p></div>
+<div class="card"><h4>Finger removal</h4><p>Cleans fingers from the page, with Undo. An Erase tool removes stains and marks.</p></div>
 <div class="card"><h4>ID card mode</h4><p>Puts the front and back on one A4 page. "No shine" joins two photos to remove a reflection.</p></div>
-<div class="card"><h4>Share only some pages</h4><p>Pick pages or type a range like 1-5, 8. PDF or JPG in three sizes.</p></div>
+<div class="card"><h4>Multi-page scans</h4><p>Put many pages in one scan, or import pictures from the gallery.</p></div>
+<div class="card"><h4>Share only some pages</h4><p>Pick pages or type a range like 1‑5, 8. PDF or JPG in three sizes.</p></div>
 <div class="card"><h4>Organise</h4><p>Folders, search, reorder, trash, list or grid view.</p></div>
-<div class="card"><h4>Optional backup</h4><p>Backs up to my own Google Drive. A small Windows app opens those scans on a PC.</p></div>
+<div class="card"><h4>Optional backup</h4><p>Backs up to Google Drive, where the app can only see the files it made itself. Scanning works offline.</p></div>
 </div>
-<p>No ads, no login and no watermark. Scanning works offline; the internet is used only if Drive backup is turned on.</p>
+
+<h3 class="sec">Three themes</h3>
+<div class="gal">
+<figure><img loading="lazy" data-zoom src="img/ownscan-themes.jpg" alt="Drawing of the home screen in the Marker, Index tabs and Blocks themes"><figcaption>Home screen in Marker, Index tabs and Blocks. Design drawing with sample names, not a screenshot.</figcaption></figure>
+<figure><img loading="lazy" data-zoom src="img/ownscan-edit.jpg" alt="Drawing of the edit screen in the Marker, Index tabs and Blocks themes"><figcaption>Edit screen in the same themes. Also a design drawing, not a screenshot.</figcaption></figure>
+</div>
 
 <h3 class="sec">How a page is processed</h3>
-<div class="step"><span>1</span><div><b>Find the page.</b> A small neural network running on the phone (ncnn) marks the page in the photo, and its edges are then refined.</div></div>
-<div class="step"><span>2</span><div><b>Flatten it.</b> The tilt is corrected, and curved book pages are straightened.</div></div>
-<div class="step"><span>3</span><div><b>Turn it upright.</b> Sideways pages are found and rotated.</div></div>
-<div class="step"><span>4</span><div><b>Clean it.</b> Shadows and fingers are removed and the chosen filter is applied.</div></div>
-<div class="step"><span>5</span><div><b>Prepare the export.</b> Finished pages are made in the background, so saving the PDF is quick.</div></div>
+<p>The page is found by a small neural network (ncnn) that runs on the phone.</p>
+<img class="sh" style="width:560px" data-zoom src="img/ownscan-pipeline.jpg" alt="Five steps: 1. find the page and refine its edges, 2. correct the tilt and straighten curves, 3. turn sideways pages upright, 4. remove shadows and fingers and add the filter, 5. prepare the PDF or JPG in the background"><div class="cap">From photo to finished page (simplified drawing). Click to enlarge.</div>
 
 <h3 class="sec">Test results</h3>
 <table class="t"><tr><th>Test</th><th>Result</th></tr>
@@ -364,59 +375,98 @@ D["own-scan"] = `
 <tr><td>Hard ID card photos (v1.4)</td><td>Card found in 84 of 96</td></tr></table>
 <p class="mu sm">These tests were run by Claude on a computer. The 99 photos were also used to train the page finder, so that result is not an independent test.</p>
 
+<h3 class="sec">Known limits</h3>
+<ul><li>Writing hidden under a finger can't be recovered. The app suggests a retake.</li>
+<li>Version 1.8 takes about 50% longer per page than 1.7, because it also straightens curved pages.</li></ul>
+
 <h3 class="sec">Version history</h3>
 <table class="t"><tr><th>Version</th><th>What changed</th></tr>
-<tr><td>2.0</td><td>Three themes (Marker, Index tabs, Blocks), a new scan animation and a crash fix in the page finder</td></tr>
+<tr><td>2.0</td><td>Three themes, a new scan animation and a crash fix in the page finder</td></tr>
 <tr><td>1.9</td><td>Pages are prepared in the background, so export is quick</td></tr>
-<tr><td>1.8</td><td>Curved book pages straightened; crop and rotate bugs from 1.7 fixed</td></tr>
+<tr><td>1.8</td><td>Curved book pages straightened; crop and rotate problems from 1.7 fixed</td></tr>
 <tr><td>1.7</td><td>Auto-rotate, page finder trained on my photos, finger removal, Erase tool, sharper Magic Color</td></tr>
 <tr><td>1.6</td><td>Auto photo rebuilt, ID card photo always kept in full, Windows app fixed</td></tr>
 <tr><td>1.5</td><td>Share chosen pages, pages-first grid, Google sign-in in the Windows app</td></tr>
 <tr><td>1.4</td><td>ID card crop, No shine, Google Drive backup, first Windows app</td></tr>
-<tr><td>1.1 – 1.3</td><td>Curved edges, folders, search, trash, ID card mode</td></tr>
-<tr><td>1.0</td><td>Auto-crop, Magic Color, filters, multi-page PDF</td></tr></table>
-<p>The full list is in the <a href="https://github.com/amitkumardey138/own-scan/blob/main/CHANGELOG.md">changelog on GitHub</a>.</p>
+<tr><td>1.1 – 1.3</td><td>Bent page edges straightened, folders, search, trash, ID card mode</td></tr>
+<tr><td>1.0</td><td>First version (25 Dec 2026): auto-crop, Magic Color, filters, multi-page scans, PDF or JPG</td></tr></table>
+
+<h3 class="sec">Documents on GitHub</h3>
+<ol class="build">
+<li><a href="https://github.com/amitkumardey138/own-scan/blob/main/docs/01-features.md">Features</a></li>
+<li><a href="https://github.com/amitkumardey138/own-scan/blob/main/docs/02-how-it-works.md">How it works</a></li>
+<li><a href="https://github.com/amitkumardey138/own-scan/blob/main/docs/03-testing.md">Testing</a></li>
+<li><a href="https://github.com/amitkumardey138/own-scan/blob/main/docs/04-versioning-and-releases.md">Versioning and releases</a></li>
+<li><a href="https://github.com/amitkumardey138/own-scan/blob/main/docs/05-privacy.md">Privacy</a></li>
+<li><a href="https://github.com/amitkumardey138/own-scan/blob/main/docs/06-credits.md">Credits</a></li>
+</ol>
+<p>Every change in every version is in the <a href="https://github.com/amitkumardey138/own-scan/blob/main/CHANGELOG.md">changelog</a>.</p>
 
 <h3 class="sec">Technology used (by Claude)</h3>
 <span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">CameraX</span><span class="tag">C++</span><span class="tag">OpenCV</span><span class="tag">ncnn</span><span class="tag">Google Drive API</span>
-<p class="mu sm">The page-detection model started from the open-source app <a href="https://github.com/egdels/makeacopy">MakeACopy</a> (Apache 2.0).</p>
 `;
 
 /* ------------------------------------------------------------------ */
 D["own-music"] = `
-<div class="card note"><b>Who made this.</b> OWN Music is a modified version of <a href="https://github.com/isaiahscape/shift">Shift</a>, an open-source music player (GPL-3.0). The changes and the new USB audio engine were written by <b>Claude</b>, an AI assistant by Anthropic. <b>My part:</b> the idea and requirements; choosing the base app, logo and animations; testing versions on my phone with my own DAC; reporting drops and bugs; and deciding which features to keep or remove.</div>
+<div class="card note"><b>Who made this.</b> OWN Music is a modified version of <a href="https://github.com/isaiahscape/shift">Shift</a>, an open-source music player. The interface and many features come from Shift and its contributors. The changes and the new USB audio engine were written by <b>Claude</b>, an AI assistant by Anthropic. <b>My part:</b> the idea and requirements; choosing the base app, logo and animations; testing versions on my phone with my own DAC; reporting drops and bugs; and deciding which features to keep or remove.</div>
+
+<h3 class="sec">At a glance</h3>
+<table class="t">
+<tr><th>Version</th><td>1.7 (Dec 2026)</td></tr>
+<tr><th>Platform</th><td>Android</td></tr>
+<tr><th>Status</th><td>Finished and works on my phone. The app and its source code are not published yet. When the app is shared, its full source code will be shared with it.</td></tr>
+<tr><th>Made by</th><td>Planned and tested by me, coded by Claude (AI), on top of Shift</td></tr>
+<tr><th>Based on</th><td>Shift, GPL-3.0. OWN Music is under the same licence.</td></tr>
+<tr><th>Tested with</th><td>CMF Phone 2 Pro (Android 16), JCally JM6 Pro DAC and CCA CRA earphones. Not tested with other phones or DACs.</td></tr></table>
 
 <h3 class="sec">The problem</h3>
 <p>I listen through a small USB DAC. Android normally mixes and can resample the sound before it reaches the DAC. Another player's exclusive mode avoids that, but it disconnected whenever the plug moved while I was walking. A test on my phone also showed that it offers no built-in bit-perfect mode. I wanted untouched sound that also survives a loose plug.</p>
 
-<h3 class="sec">What it does</h3>
+<h3 class="sec">What was added to Shift</h3>
 <div class="grid">
 <div class="card"><h4>Exclusive USB output</h4><p>Its own USB audio driver sends the song's samples straight to the DAC at the song's own sample rate.</p></div>
-<div class="card"><h4>Auto-reconnect</h4><p>If the DAC drops, the song waits and continues from the same place when it returns.</p></div>
-<div class="card"><h4>Exclusive or Android</h4><p>One switch chooses between bit-perfect output and normal shared sound.</p></div>
+<div class="card"><h4>Exclusive or Android</h4><p>One switch chooses between bit-perfect output and normal sound shared with other apps.</p></div>
 <div class="card"><h4>Live DAC status</h4><p>Shows the connection, the output format, and how many drops happened and were recovered.</p></div>
-<div class="card"><h4>Library Cleanup</h4><p>Joins albums split by messy tags and shows duplicates once, playing the best copy. The music files are never changed.</p></div>
-<div class="card"><h4>Motion</h4><p>A live DAC pill, a record that slows down on pause and a glow that follows the music. It can be turned down.</p></div>
+<div class="card"><h4>DAC volume</h4><p>Controls the hardware volume of the DAC.</p></div>
+<div class="card"><h4>Setup and settings</h4><p>A first-run setup, and a choice of simple or advanced settings.</p></div>
+<div class="card"><h4>Motion</h4><p>A live DAC pill, a record that slows down on pause and an edge glow that follows the music.</p></div>
+</div>
+
+<h3 class="sec">Auto-reconnect and Library Cleanup</h3>
+<div class="gal">
+<figure><img loading="lazy" data-zoom src="img/ownmusic-reconnect.jpg" alt="Five steps: the song is playing, the DAC drops, the song waits, the DAC is back, and the song continues from the same place"><figcaption>Auto-reconnect: if the DAC drops, the song waits and continues from the same place.</figcaption></figure>
+<figure><img loading="lazy" data-zoom src="img/ownmusic-cleanup.jpg" alt="Drawing with sample names: two halves of a split album become one album, and three copies of a song become one entry that plays the FLAC copy"><figcaption>Library Cleanup: fixes albums split by messy tags and hides duplicates. The names are samples. It can also check with MusicBrainz.</figcaption></figure>
 </div>
 
 <h3 class="sec">How the sound travels</h3>
-<img class="sh" data-zoom src="img/ownmusic-path.jpg" alt="Diagram comparing exclusive mode, where samples go from the decoder through the OWN USB driver to the DAC, with Android mode, where they pass through the Android mixer"><div class="cap">Exclusive mode skips the Android mixer (simplified).</div>
+<img class="sh" style="width:560px" data-zoom src="img/ownmusic-sound-path.jpg" alt="Diagram: in exclusive mode the song goes through the OWN USB driver to the DAC with the same samples and rate. In Android mode it goes through the Android mixer, where it is mixed and can be resampled"><div class="cap">Exclusive mode skips the Android mixer (simplified). Click to enlarge.</div>
+
+<h3 class="sec">Known limits</h3>
+<ul><li>In exclusive mode, other apps can't use the DAC. Switch to Android mode or replug the DAC to share it.</li>
+<li>In exclusive mode the sound can start loud. Check the volume before putting earphones in.</li></ul>
 
 <h3 class="sec">Version history</h3>
 <table class="t"><tr><th>Version</th><th>What changed</th></tr>
-<tr><td>1.7</td><td>Current version. Same code as 1.5, which I liked best and confirmed on my phone</td></tr>
-<tr><td>1.6 – 1.6.2</td><td>Tried sharing the DAC with other apps. It was not worth it, so it was removed</td></tr>
-<tr><td>1.5</td><td>Live DAC pill, instant switch to exclusive mode, edge glow</td></tr>
+<tr><td>1.7</td><td>Current version. Same code as 1.5, with a higher number so that it installs over 1.6</td></tr>
+<tr><td>1.6 – 1.6.2</td><td>Withdrawn. Tried sharing the DAC with other apps, but it was not worth it in daily use</td></tr>
+<tr><td>1.5</td><td>Faster DAC pill, instant switch to exclusive mode, edge glow</td></tr>
 <tr><td>1.4</td><td>New animations and a "Motion &amp; effects" setting</td></tr>
 <tr><td>1.3</td><td>Unused features removed: app size from 36.4 MB to 15.9 MB. First-run setup, simple and advanced settings</td></tr>
-<tr><td>1.2</td><td>New logo, Library Cleanup, DAC card on the home screen</td></tr>
-<tr><td>1.1</td><td>Own playback engine and exclusive mode</td></tr>
+<tr><td>1.2</td><td>New logo and name, Library Cleanup, DAC card on the home screen</td></tr>
+<tr><td>1.1</td><td>Own playback engine with exclusive USB mode</td></tr>
 <tr><td>1.0</td><td>Rebuilt on Shift's source code</td></tr>
-<tr><td>0.1 – 0.4</td><td>Test app for the USB driver and auto-reconnect</td></tr></table>
-<p>The full list is in the <a href="https://github.com/amitkumardey138/own-music/blob/main/CHANGELOG.md">changelog on GitHub</a>.</p>
+<tr><td>0.1 – 0.4</td><td>Test app for the USB driver, auto-reconnect and a drops report</td></tr></table>
 
-<h3 class="sec">What I learned</h3>
-<p>Removing features improved the app as much as adding them. DAC sharing and song-link import both looked good as ideas, but were not useful in daily use.</p>
+
+<h3 class="sec">Documents on GitHub</h3>
+<ol class="build">
+<li><a href="https://github.com/amitkumardey138/own-music/blob/main/docs/01-features.md">Features</a></li>
+<li><a href="https://github.com/amitkumardey138/own-music/blob/main/docs/02-how-it-works.md">How it works</a></li>
+<li><a href="https://github.com/amitkumardey138/own-music/blob/main/docs/03-testing.md">Testing</a></li>
+<li><a href="https://github.com/amitkumardey138/own-music/blob/main/docs/04-versioning-and-releases.md">Versioning and releases</a></li>
+<li><a href="https://github.com/amitkumardey138/own-music/blob/main/docs/05-licence-and-credits.md">Licence and credits</a></li>
+</ol>
+<p>Every change in every version is in the <a href="https://github.com/amitkumardey138/own-music/blob/main/CHANGELOG.md">changelog</a>.</p>
 
 <h3 class="sec">Technology used (by Claude)</h3>
 <span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Media3</span><span class="tag">FFmpeg</span><span class="tag">C</span><span class="tag">USB Audio Class</span>
