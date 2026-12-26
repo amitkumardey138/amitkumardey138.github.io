@@ -333,11 +333,14 @@ D.thesis = `
 D["own-scan"] = `
 <div class="card note"><b>Who made this.</b> The code was written by <b>Claude</b>, an AI assistant by Anthropic. <b>My part:</b> the idea; the feature list; choosing the designs; giving 99 of my own page photos to improve the page finder; testing versions on my phone (CMF Phone 2 Pro) and reporting what was wrong. I do not claim Kotlin or C++ image processing as my own skills.</div>
 
+<p class="row"><a class="btn" href="files/OWN-Scan-v2.0.apk" download>Download for Android (APK, 27.8 MB)</a></p>
+<p class="mu sm">Test version 2.0, for 64-bit phones with Android 10 or newer. Open the file on your phone and allow the install when Android asks. Google Drive backup may not work for you yet; everything else works without it. Uninstalling the app deletes scans that are not backed up.</p>
+
 <h3 class="sec">At a glance</h3>
 <table class="t">
 <tr><th>Version</th><td>2.0 (26 Dec 2026)</td></tr>
 <tr><th>Platform</th><td>Android, with a small Windows app for backed-up scans</td></tr>
-<tr><th>Status</th><td>Being tested on my phone. A personal app, not on the Play Store. The source code and APK are not published yet.</td></tr>
+<tr><th>Status</th><td>Test version. I am still testing it on my phone. A personal app, not on the Play Store. The source code is not published yet.</td></tr>
 <tr><th>Made by</th><td>Planned and tested by me, coded by Claude (AI)</td></tr>
 <tr><th>Based on</th><td>The page-detection model started from the open-source app <a href="https://github.com/egdels/makeacopy">MakeACopy</a> (Apache 2.0)</td></tr></table>
 
