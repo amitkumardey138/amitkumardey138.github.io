@@ -94,7 +94,7 @@
   <div id="plist">
     <h2>Projects</h2>
     <p class="mu">Click a project to see the problem, how it works, and who did what.</p>
-    <div class="card note"><b>Honest note on who made what.</b> Course projects were done by me, or by me with the teammates named on each page. The <b>print server</b> and <b>this website</b> were built by <b>Claude</b>, an AI assistant by Anthropic: I gave the idea, the features and the content, and tested them; Claude wrote the code. The longer project write-ups were drafted by Claude from my own lab reports and checked by me.</div>
+    <div class="card note"><b>Honest note on who made what.</b> Course projects were done by me, or by me with the teammates named on each page. The <b>print server</b>, <b>OWN Scan</b>, <b>OWN Music</b> and <b>this website</b> were built by <b>Claude</b>, an AI assistant by Anthropic: I gave the idea, the features and the content, and tested them; Claude wrote the code. The longer project write-ups were drafted by Claude from my own lab reports and checked by me.</div>
     <div class="grid" id="pgrid"></div>
   </div>
   <div id="pdetail" hidden></div>
@@ -105,9 +105,9 @@
   <h2>Experience and leadership</h2>
   <div class="tl">
     <div><b>Organizing Secretary</b><span class="mu">IEEE CUET Signal Processing Society · Aug 2026 – present</span>
-      <p>Organizing events and activities for students interested in signal processing.</p></div>
+      <p>Committee member of the student society for signal processing.</p></div>
     <div><b>Publicity Coordinator</b><span class="mu">IEEE CUET Student Branch · Sep 2025 – 2026</span>
-      <p>Promoted the branch's events and programs to students.</p></div>
+      <p>Publicity team of the student branch.</p></div>
     <div><b>Class Representative (CR)</b><span class="mu">EEE'21 batch, CUET · 2024 (second year)</span>
       <p>The link between my class and the teachers and department for one year: class schedules, notices and student concerns.</p></div>
     <div><b>Intern</b><span class="mu">Dhaka Electricity Supply PLC (DESCO) · Apr 26 – May 7, 2026</span>
@@ -178,7 +178,7 @@
 <footer>© 2026 Amit Kumar Dey · Chattogram, Bangladesh<br>This website was built by Claude (an AI assistant by Anthropic) from my instructions. The content, projects and choices are mine.</footer>
 </main>
 
-<script src="project-details.js?v=20261205d"></script>
+<script src="project-details.js?v=20261226"></script>
 <script>
 /* ---------- project data (only facts I have verified) ---------- */
 var P = [
@@ -250,6 +250,17 @@ var P = [
   did:["Designed the robot's body.","Worked with a local workshop to build it.","A senior helped with the electronics."],
   tools:["Mechanical design","Working with fabricators"],
   gallery:[["img/robot-side.jpg","Side view of the finished robot"],["img/robot-side-outdoor.jpg","Robot with its front plate"],["img/robot-top.jpg","Top view: motors, wheels and wiring"],["img/robot-top-open.jpg","Top view with the front plate"],["img/robot-wiring.jpg","Electronics and wiring close-up"]]},
+ {id:"own-scan", title:"OWN Scan: Ad-Free Document Scanner App", sub:"Android app · Built with Claude (AI) · I planned and tested it", when:"Dec 2026 – present",
+  blurb:"A clean scanner app for my own use: auto-crop, Magic Color, ID card mode and quick PDF sharing, with no ads or login.",
+  tags:["AI-assisted build","Android","Image processing"],
+  thumb:"img/ownscan-cover.jpg", code:"https://github.com/amitkumardey138/own-scan", codeLabel:"Details and changelog on GitHub",
+  gallery:[["img/ownscan-themes.jpg","Home screen in the three themes (design drawings with sample names, not screenshots)."],["img/ownscan-edit.jpg","Edit screen in the three themes (design drawings)."]],
+  status:"Version 2.0 (26 Dec 2026) is being tested on my phone. The app is for my own use and is not on the Play Store."},
+ {id:"own-music", title:"OWN Music: Bit-Perfect USB DAC Player", sub:"Android app · Based on Shift (GPL-3.0) · Built with Claude (AI)", when:"Dec 2026",
+  blurb:"A music player that sends untouched sound to a USB DAC and carries on by itself if the plug moves.",
+  tags:["AI-assisted build","Android","Audio"],
+  thumb:"img/ownmusic-cover.jpg", code:"https://github.com/amitkumardey138/own-music", codeLabel:"Details and changelog on GitHub",
+  status:"Version 1.7 is finished and works on my phone (CMF Phone 2 Pro with a JCally JM6 Pro DAC). It has not been tested with other DACs."},
  {id:"print-server", title:"Wi-Fi and Telegram Print Server", sub:"Built with Claude (AI) · I planned and tested it", when:"Nov 2026 – present",
   blurb:"A shared printer made smart: print from any phone over Wi-Fi or Telegram, two-sided on a one-sided printer, with fair cost sharing.",
   tags:["AI-assisted build","Product planning","Testing"],
@@ -317,7 +328,7 @@ function showDetail(id){
     if(p.status) h+='<h3 class="sec">Status</h3><p>'+p.status+'</p>';
   }
   if(p.slides) h+='<p class="row"><a class="btn" href="'+p.slides+'" target="_blank" rel="noopener">View the slides (PDF)</a></p>';
-  if(p.code) h+='<p class="row"><a class="btn" href="'+p.code+'">View code on GitHub</a></p>';
+  if(p.code) h+='<p class="row"><a class="btn" href="'+p.code+'">'+(p.codeLabel||'View code on GitHub')+'</a></p>';
   $('#pdetail').innerHTML=h; $('#pdetail').hidden=false; $('#plist').hidden=true;
   window.scrollTo(0,0);
 }
